@@ -197,18 +197,51 @@
   );
 }
 
-@keyframes orb-float {
-  0%,
-  100% {
-    transform: translateY(0);
+/* Pale globe from the deck. The centre of the circle sits on the top-right corner. */
+.deck-globe {
+  --globe: 220px;
+  position: absolute;
+  width: var(--globe);
+  aspect-ratio: 1;
+  top: calc(var(--globe) / -2);
+  right: calc(var(--globe) / -2);
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle at center,
+    #fff6e8 0%,
+    #feebd6 36%,
+    #fde3d0 58%,
+    #f6d2d4 78%,
+    #ecd8df 90%,
+    rgba(255, 255, 255, 0) 98%
+  );
+  pointer-events: none;
+}
+
+.deck-globe-sm {
+  --globe: 180px;
+}
+
+@media (min-width: 768px) {
+  .deck-globe {
+    --globe: min(64vw, 880px);
   }
-  50% {
-    transform: translateY(-12px);
+
+  .deck-globe-sm {
+    --globe: min(46vw, 560px);
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .orb-float {
-    animation: orb-float 7s ease-in-out infinite;
-  }
+.deck-bar {
+  height: 22px;
+  background-image: linear-gradient(
+    90deg,
+    #e49051 0%,
+    #c37173 22%,
+    #9b458d 40%,
+    #933a90 50%,
+    #b2507b 68%,
+    #e07e59 88%,
+    #ec8a4e 100%
+  );
 }

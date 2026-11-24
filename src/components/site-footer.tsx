@@ -1,19 +1,15 @@
-import Image from "next/image";
 import Link from "next/link";
+import { DeckBar } from "@/components/deck";
+import { Logo } from "@/components/logo";
 import { company, contactEmail, nav } from "@/lib/site";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border bg-paper">
+    <footer className="bg-white">
+      <DeckBar />
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <Image
-            src="/brand/logo.png"
-            alt="Ordino"
-            width={606}
-            height={169}
-            className="h-8 w-auto"
-          />
+          <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
             Virtual queuing for theme parks, water parks, sports venues and
             cultural attractions. Complex made simple.

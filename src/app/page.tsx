@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "cn";
+import { DeckBar, DeckGlobe } from "@/components/deck";
 import { buttonVariants } from "@/components/ui/button";
 import { DemoForm } from "@/components/demo-form";
 
@@ -133,60 +134,50 @@ const ghostLink = cn(
 export default function HomePage() {
   return (
     <>
-      <section className="relative overflow-hidden">
-        <div className="brand-gradient absolute inset-x-0 top-0 h-1.5" aria-hidden />
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-16 pt-14 md:grid-cols-[1.15fr_0.85fr] md:pt-20">
-          <div>
-            <p className="text-sm font-bold tracking-wide text-plum">
-              Virtual queuing for attractions
-            </p>
-            <h1 className="mt-4 max-w-xl text-4xl font-medium leading-[1.05] text-ink sm:text-6xl">
-              We built virtual queuing. Now we have reimagined it.
-            </h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-[#333]">
-              Decades of technical know-how, taken back to first principles, after
-              listening to guests and operators. Proprietary algorithms, a current
-              stack, and integration treated as part of the design from the start.
-            </p>
-            <p className="mt-4 text-sm font-bold uppercase tracking-[0.16em] text-plum-dark">
-              Complex made simple
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="#demo" className={amberLink}>
-                Book a demo
-              </Link>
-              <Link href="/pricing" className={ghostLink}>
-                The commercial model
-              </Link>
-            </div>
-          </div>
-          <div className="relative mx-auto w-full max-w-md">
-            <div
-              className="absolute inset-8 rounded-full bg-[radial-gradient(circle,#ffbc7d_0%,#dc237c55_42%,transparent_70%)] blur-2xl"
-              aria-hidden
-            />
-            <Image
-              src="/brand/orb.png"
-              alt=""
-              width={192}
-              height={192}
-              className="orb-float relative mx-auto h-56 w-56 sm:h-72 sm:w-72"
-            />
-            <ul className="relative mt-6 flex flex-wrap justify-center gap-2">
-              {["Parallel", "Premium", "ADApt"].map((mode) => (
-                <li
-                  key={mode}
-                  className="rounded-full border border-white bg-white/90 px-4 py-2 text-sm font-bold text-ink shadow-sm"
-                >
-                  {mode}
-                </li>
-              ))}
-            </ul>
+      <section className="relative overflow-hidden bg-white">
+        <DeckGlobe />
+        <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-14 md:pb-24 md:pt-20">
+          <h1 className="max-w-xl text-5xl leading-[0.92] font-normal text-plum-deep sm:text-7xl">
+            Ordino
+            <br />
+            Park
+            <br />
+            Platform
+          </h1>
+          <p className="mt-8 max-w-xl text-xl text-[#7f7f7f] md:text-2xl">
+            We built virtual queuing. Now we have reimagined it.
+          </p>
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#333]">
+            Decades of technical know-how, taken back to first principles, after
+            listening to guests and operators. Proprietary algorithms, a current
+            stack, and integration treated as part of the design from the start.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="#demo" className={amberLink}>
+              Book a demo
+            </Link>
+            <Link href="/pricing" className={ghostLink}>
+              The commercial model
+            </Link>
           </div>
         </div>
+        <DeckBar />
       </section>
 
-      <section id="day" className="scroll-mt-20 px-5 pb-6">
+      <figure className="bg-white">
+        <div className="relative aspect-[2400/1310] w-full md:aspect-auto md:h-[min(56vw,620px)]">
+          <Image
+            src="/photos/guest-day.jpg"
+            alt="Guests on a theme park balcony watch a roller coaster, two of them holding up their phones."
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[center_62%]"
+          />
+        </div>
+      </figure>
+
+      <section id="day" className="scroll-mt-20 px-5 pt-8 pb-6">
         <div className="mx-auto max-w-6xl overflow-hidden rounded-[28px] border border-border bg-white">
           <div className="flex flex-col gap-2 border-b border-border px-6 py-6 md:flex-row md:items-end md:justify-between md:px-8">
             <div>

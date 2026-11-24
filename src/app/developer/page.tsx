@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cn } from "cn";
+import { DeckBar, DeckGlobe } from "@/components/deck";
 import { buttonVariants } from "@/components/ui/button";
 
 export const metadata: Metadata = {
@@ -62,18 +63,20 @@ const webhook = `{
 export default function DeveloperPage() {
   return (
     <>
-      <section className="border-b border-border">
-        <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
+      <section className="relative overflow-hidden bg-white">
+        <DeckGlobe size="sm" />
+        <div className="relative mx-auto max-w-6xl px-5 py-16 md:py-20">
           <p className="text-sm font-bold tracking-wide text-plum">Developers</p>
-          <h1 className="mt-3 max-w-3xl text-4xl font-medium leading-[1.08] text-ink md:text-6xl">
+          <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-plum-deep md:text-6xl">
             The queue, inside the stack you already run.
           </h1>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#333]">
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#7f7f7f]">
             Ordino is API-first middleware for virtual queuing. Ticketing, the app
-            and park operations stay where they are. We eradicate the duplicate
-            journey, not the systems your team already knows.
+            and park operations stay where they are. The guest journey stays in
+            one place, across the systems your team already knows.
           </p>
         </div>
+        <DeckBar />
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-14">

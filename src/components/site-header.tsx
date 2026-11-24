@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -14,6 +13,7 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
+import { Logo } from "@/components/logo";
 import { nav } from "@/lib/site";
 
 function current(pathname: string, href: string) {
@@ -30,17 +30,10 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/80 bg-paper/90 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5">
+    <header className="sticky top-0 z-40 border-b border-border/80 bg-white/90 backdrop-blur-md">
+      <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-4 px-5 py-2">
         <Link href="/" className="shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
-          <Image
-            src="/brand/logo.png"
-            alt="Ordino"
-            width={606}
-            height={169}
-            priority
-            className="h-9 w-auto"
-          />
+          <Logo priority />
         </Link>
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
           {nav.map((item) => (
