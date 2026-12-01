@@ -17,7 +17,8 @@ const topics = [
 type Field = "name" | "email" | "venue";
 type Errors = Partial<Record<Field, string>>;
 
-const fieldClass = "h-11 rounded-xl bg-white px-3 text-base md:text-sm";
+const fieldClass =
+  "h-11 rounded-xl border-white/15 bg-white/5 px-3 text-base text-foreground md:text-sm";
 
 export function DemoForm() {
   const [errors, setErrors] = useState<Errors>({});
@@ -138,7 +139,7 @@ export function DemoForm() {
             id="role"
             name="role"
             defaultValue="operator"
-            className="h-11 w-full rounded-xl border border-input bg-white px-3 text-sm text-ink outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
+            className="h-11 w-full rounded-xl border border-white/15 bg-white/5 px-3 text-sm text-foreground outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
           >
             <option value="operator">Operator</option>
             <option value="commercial">Commercial</option>
@@ -153,7 +154,7 @@ export function DemoForm() {
           {topics.map(([value, label]) => (
             <label
               key={value}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-border bg-white px-3 py-2 text-sm font-semibold has-checked:border-plum has-checked:bg-accent"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-2 text-sm font-semibold has-checked:border-peach has-checked:bg-white/10"
             >
               <input type="checkbox" name="topic" value={value} className="accent-plum" />
               {label}
@@ -168,7 +169,7 @@ export function DemoForm() {
           name="message"
           rows={4}
           placeholder="Season length, gates, or the system Ordino would sit beside."
-          className="min-h-28 rounded-xl bg-white px-3 py-2 text-base md:text-sm"
+          className="min-h-28 rounded-xl border-white/15 bg-white/5 px-3 py-2 text-base text-foreground md:text-sm"
         />
       </div>
       <div className="flex flex-wrap items-center gap-3">
@@ -183,13 +184,13 @@ export function DemoForm() {
         </p>
       </div>
       {note ? (
-        <div className="rounded-2xl border border-border bg-white p-4" role="status">
-          <p className="font-bold text-ink">Your note is ready.</p>
+        <div className="rounded-2xl border border-white/10 bg-white/5 p-4" role="status">
+          <p className="font-bold text-foreground">Your note is ready.</p>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
             Your email app should open with this addressed to {contactEmail}. If it
             does not, copy the note and send it yourself.
           </p>
-          <pre className="mt-3 whitespace-pre-wrap text-sm text-ink">{note}</pre>
+          <pre className="mt-3 whitespace-pre-wrap text-sm text-foreground">{note}</pre>
           <Button type="button" variant="outline" className="mt-3 rounded-full" onClick={copyNote}>
             {copied ? "Copied" : "Copy note"}
           </Button>

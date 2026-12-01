@@ -94,14 +94,14 @@ const faqs = [
 export default function PricingPage() {
   return (
     <>
-      <section className="relative overflow-hidden bg-white">
+      <section className="relative overflow-hidden">
         <DeckGlobe size="sm" />
         <div className="relative mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold tracking-wide text-plum">Pricing</p>
-          <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-plum-deep md:text-6xl">
+          <p className="text-sm font-bold tracking-wide text-peach">Pricing</p>
+          <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-foreground md:text-6xl">
             No revenue share. No surprises.
           </h1>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#7f7f7f]">
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
             A modern SaaS agreement. You pay for the platform, you keep the guest
             spend, and the features you switch on are part of the model.
           </p>
@@ -110,32 +110,32 @@ export default function PricingPage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-14">
-        <h2 className="text-2xl font-medium text-ink">Three shapes. One product.</h2>
+        <h2 className="text-2xl font-medium text-foreground">Three shapes. One product.</h2>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
           These are how we talk about a venue, not three locked packages. The
           platform is the same. The emphasis follows the operation.
         </p>
         <ul className="mt-6 grid gap-4 lg:grid-cols-3">
           {shapes.map((shape) => (
-            <li key={shape.name} className="overflow-hidden rounded-3xl border border-border bg-white">
+            <li key={shape.name} className="overflow-hidden rounded-3xl border border-white/10 bg-card">
               <div className={cn("h-2", shape.accent)} />
               <div className="p-6">
-                <p className="text-sm font-bold text-plum-dark">{shape.fit}</p>
-                <h3 className="mt-1 text-2xl font-bold text-ink">{shape.name}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#333]">{shape.body}</p>
+                <p className="text-sm font-bold text-peach">{shape.fit}</p>
+                <h3 className="mt-1 text-2xl font-bold text-foreground">{shape.name}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{shape.body}</p>
               </div>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className="border-y border-border bg-white">
+      <section className="border-y border-white/10 bg-white/[0.03]">
         <div className="mx-auto max-w-6xl px-5 py-14">
-          <h2 className="text-2xl font-medium text-ink">What the agreement covers</h2>
+          <h2 className="text-2xl font-medium text-foreground">What the agreement covers</h2>
           <div className="mt-6 overflow-x-auto">
             <table className="w-full min-w-[640px] border-separate border-spacing-0 text-left text-sm">
               <thead>
-                <tr className="text-ink">
+                <tr className="text-foreground">
                   <th className="border-b border-border py-3 pr-4 font-bold">Capability</th>
                   <th className="border-b border-border px-4 py-3 font-bold">Seasonal</th>
                   <th className="border-b border-border px-4 py-3 font-bold">Estate</th>
@@ -150,8 +150,8 @@ export default function PricingPage() {
                         key={`${row[0]}-${index}`}
                         className={cn(
                           "border-b border-border py-3 align-top",
-                          index === 0 ? "pr-4 font-semibold text-ink" : "px-4 text-[#333]",
-                          cell === "Built for this" && "font-bold text-plum-dark",
+                          index === 0 ? "pr-4 font-semibold text-foreground" : "px-4 text-muted-foreground",
+                          cell === "Built for this" && "font-bold text-peach",
                         )}
                       >
                         {cell}
@@ -166,22 +166,22 @@ export default function PricingPage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-14">
-        <h2 className="text-2xl font-medium text-ink">How a proposal is built</h2>
+        <h2 className="text-2xl font-medium text-foreground">How a proposal is built</h2>
         <ol className="mt-6 grid gap-4 md:grid-cols-2">
           {steps.map((step) => (
-            <li key={step.n} className="rounded-3xl border border-border bg-white p-6">
+            <li key={step.n} className="rounded-3xl border border-white/10 bg-card p-6">
               <span className="text-sm font-black text-amber">{step.n}</span>
-              <h3 className="mt-2 text-xl font-bold text-ink">{step.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#333]">{step.body}</p>
+              <h3 className="mt-2 text-xl font-bold text-foreground">{step.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{step.body}</p>
             </li>
           ))}
         </ol>
       </section>
 
-      <section className="border-t border-border bg-white">
+      <section className="border-t border-white/10">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <h2 className="text-2xl font-medium text-ink">Questions we get first</h2>
+            <h2 className="text-2xl font-medium text-foreground">Questions we get first</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               If the answer you need is a number for your venue, that belongs in a
               proposal, not on a public card.
@@ -199,10 +199,10 @@ export default function PricingPage() {
           <Accordion className="divide-y divide-border">
             {faqs.map((faq) => (
               <AccordionItem key={faq.q} value={faq.q}>
-                <AccordionTrigger className="py-4 text-base font-bold text-ink hover:no-underline">
+                <AccordionTrigger className="py-4 text-base font-bold text-foreground hover:no-underline">
                   {faq.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-sm leading-relaxed text-[#333]">
+                <AccordionContent className="text-sm leading-relaxed text-muted-foreground">
                   {faq.a}
                 </AccordionContent>
               </AccordionItem>

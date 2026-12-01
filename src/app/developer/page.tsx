@@ -63,14 +63,14 @@ const webhook = `{
 export default function DeveloperPage() {
   return (
     <>
-      <section className="relative overflow-hidden bg-white">
+      <section className="relative overflow-hidden">
         <DeckGlobe size="sm" />
         <div className="relative mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold tracking-wide text-plum">Developers</p>
-          <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-plum-deep md:text-6xl">
+          <p className="text-sm font-bold tracking-wide text-peach">Developers</p>
+          <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-foreground md:text-6xl">
             The queue, inside the stack you already run.
           </h1>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#7f7f7f]">
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
             Ordino is API-first middleware for virtual queuing. Ticketing, the app
             and park operations stay where they are. The guest journey stays in
             one place, across the systems your team already knows.
@@ -80,7 +80,7 @@ export default function DeveloperPage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-14">
-        <h2 className="text-2xl font-medium text-ink">Where Ordino sits</h2>
+        <h2 className="text-2xl font-medium text-foreground">Where Ordino sits</h2>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
           Partnership is the architecture. The speciality stays narrow so the
           integration can stay clean.
@@ -88,8 +88,8 @@ export default function DeveloperPage() {
         <div className="mt-8 grid gap-4 lg:grid-cols-[1fr_220px_1fr] lg:items-center">
           <ul className="grid gap-3">
             {neighbours.slice(0, 3).map((item) => (
-              <li key={item.name} className="rounded-2xl border border-border bg-white px-5 py-4">
-                <p className="font-bold text-ink">{item.name}</p>
+              <li key={item.name} className="rounded-2xl border border-white/10 bg-card px-5 py-4">
+                <p className="font-bold text-foreground">{item.name}</p>
                 <p className="text-sm text-muted-foreground">{item.detail}</p>
               </li>
             ))}
@@ -101,8 +101,8 @@ export default function DeveloperPage() {
           </div>
           <ul className="grid gap-3">
             {neighbours.slice(3).map((item) => (
-              <li key={item.name} className="rounded-2xl border border-border bg-white px-5 py-4">
-                <p className="font-bold text-ink">{item.name}</p>
+              <li key={item.name} className="rounded-2xl border border-white/10 bg-card px-5 py-4">
+                <p className="font-bold text-foreground">{item.name}</p>
                 <p className="text-sm text-muted-foreground">{item.detail}</p>
               </li>
             ))}
@@ -110,14 +110,14 @@ export default function DeveloperPage() {
         </div>
       </section>
 
-      <section className="border-y border-border bg-white">
+      <section className="border-y border-white/10 bg-white/[0.03]">
         <div className="mx-auto max-w-6xl px-5 py-14">
-          <h2 className="text-2xl font-medium text-ink">What crosses the boundary</h2>
+          <h2 className="text-2xl font-medium text-foreground">What crosses the boundary</h2>
           <ul className="mt-6 grid gap-4 md:grid-cols-2">
             {crosses.map((item) => (
-              <li key={item.title} className="rounded-3xl border border-border bg-paper p-6">
-                <h3 className="text-xl font-bold text-ink">{item.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#333]">{item.body}</p>
+              <li key={item.title} className="rounded-3xl border border-white/10 bg-card p-6">
+                <h3 className="text-xl font-bold text-foreground">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
               </li>
             ))}
           </ul>
@@ -127,7 +127,7 @@ export default function DeveloperPage() {
       <section className="mx-auto max-w-6xl px-5 py-14">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div className="max-w-2xl">
-            <h2 className="text-2xl font-medium text-ink">The shape of the model</h2>
+            <h2 className="text-2xl font-medium text-foreground">The shape of the model</h2>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               Illustrative only. The live contract, sandbox and credentials are
               issued when we onboard your stack. Nothing on this page is a
@@ -139,7 +139,7 @@ export default function DeveloperPage() {
           </span>
         </div>
         <div className="mt-6 grid gap-4 lg:grid-cols-2">
-          <figure className="overflow-hidden rounded-3xl bg-ink text-white">
+          <figure className="overflow-hidden rounded-3xl border border-white/10 bg-ink text-white">
             <figcaption className="border-b border-white/10 px-5 py-3 text-sm font-bold text-peach">
               A reservation, as partners model it
             </figcaption>
@@ -147,7 +147,7 @@ export default function DeveloperPage() {
               <code>{reservation}</code>
             </pre>
           </figure>
-          <figure className="overflow-hidden rounded-3xl bg-ink text-white">
+          <figure className="overflow-hidden rounded-3xl border border-white/10 bg-ink text-white">
             <figcaption className="border-b border-white/10 px-5 py-3 text-sm font-bold text-peach">
               A state change on the feed
             </figcaption>
@@ -156,18 +156,18 @@ export default function DeveloperPage() {
             </pre>
           </figure>
         </div>
-        <ul className="mt-6 grid gap-3 text-sm leading-relaxed text-[#333] md:grid-cols-3">
-          <li className="rounded-2xl border border-border bg-white p-5">
-            <span className="font-bold text-ink">Retries are safe.</span> A repeated
+        <ul className="mt-6 grid gap-3 text-sm leading-relaxed text-muted-foreground md:grid-cols-3">
+          <li className="rounded-2xl border border-white/10 bg-card p-5">
+            <span className="font-bold text-foreground">Retries are safe.</span> A repeated
             write must not create a second reservation for the same guest and window.
           </li>
-          <li className="rounded-2xl border border-border bg-white p-5">
-            <span className="font-bold text-ink">The feed is live.</span> Return
+          <li className="rounded-2xl border border-white/10 bg-card p-5">
+            <span className="font-bold text-foreground">The feed is live.</span> Return
             windows and capacity changes are for the moment they happen, not a
             nightly file.
           </li>
-          <li className="rounded-2xl border border-border bg-white p-5">
-            <span className="font-bold text-ink">Access is a field.</span> ADApt is
+          <li className="rounded-2xl border border-white/10 bg-card p-5">
+            <span className="font-bold text-foreground">Access is a field.</span> ADApt is
             on the reservation, so an accessible party is not a parallel process in
             another tool.
           </li>

@@ -94,74 +94,41 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-:root {
+:root,
+.dark {
   --font-sans: "Silka", ui-sans-serif, system-ui, sans-serif;
-  --background: #fff8f3;
-  --foreground: #1c244b;
-  --card: #ffffff;
-  --card-foreground: #1c244b;
-  --popover: #ffffff;
-  --popover-foreground: #1c244b;
-  --primary: #1c244b;
-  --primary-foreground: #ffffff;
+  --background: #070a16;
+  --foreground: #f4f1ec;
+  --card: #101628;
+  --card-foreground: #f4f1ec;
+  --popover: #12182c;
+  --popover-foreground: #f4f1ec;
+  --primary: #f4f1ec;
+  --primary-foreground: #070a16;
   --secondary: #fcb140;
   --secondary-foreground: #1c244b;
-  --muted: #f4ebe3;
-  --muted-foreground: #5c534c;
-  --accent: #f8e8f2;
-  --accent-foreground: #6e0f6c;
+  --muted: #161d33;
+  --muted-foreground: #b4b0be;
+  --accent: #2a1830;
+  --accent-foreground: #f3c6ee;
   --destructive: #ef4136;
-  --border: #eadfd4;
-  --input: #e4d5c8;
-  --ring: #92278f;
+  --border: rgba(255, 255, 255, 0.12);
+  --input: rgba(255, 255, 255, 0.16);
+  --ring: #e7b0e4;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
   --chart-4: oklch(0.371 0 0);
   --chart-5: oklch(0.269 0 0);
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --sidebar: #101628;
+  --sidebar-foreground: #f4f1ec;
+  --sidebar-primary: #fcb140;
+  --sidebar-primary-foreground: #1c244b;
+  --sidebar-accent: #161d33;
+  --sidebar-accent-foreground: #f4f1ec;
+  --sidebar-border: rgba(255, 255, 255, 0.12);
+  --sidebar-ring: #e7b0e4;
 }
 
 @layer base {
@@ -170,6 +137,7 @@
   }
   html {
     @apply scroll-smooth font-sans;
+    color-scheme: dark;
   }
   body {
     @apply bg-background text-foreground;
@@ -197,7 +165,7 @@
   );
 }
 
-/* Pale globe from the deck. The centre of the circle sits on the top-right corner. */
+/* Deck globe, held as a soft brand glow so the page stays dark. The centre sits on the top-right corner. */
 .deck-globe {
   --globe: 220px;
   position: absolute;
@@ -208,12 +176,10 @@
   border-radius: 9999px;
   background: radial-gradient(
     circle at center,
-    #fff6e8 0%,
-    #feebd6 36%,
-    #fde3d0 58%,
-    #f6d2d4 78%,
-    #ecd8df 90%,
-    rgba(255, 255, 255, 0) 98%
+    rgba(252, 177, 64, 0.1) 0%,
+    rgba(220, 35, 124, 0.07) 42%,
+    rgba(146, 39, 143, 0.05) 68%,
+    rgba(7, 10, 22, 0) 88%
   );
   pointer-events: none;
 }

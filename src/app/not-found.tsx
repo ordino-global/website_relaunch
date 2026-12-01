@@ -5,9 +5,9 @@ import { buttonVariants } from "@/components/ui/button";
 export default function NotFound() {
   return (
     <section className="mx-auto max-w-3xl px-5 py-24">
-      <p className="text-sm font-bold text-plum">404</p>
-      <h1 className="mt-3 text-4xl font-medium text-ink">That page is not on the map.</h1>
-      <p className="mt-4 max-w-md text-base leading-relaxed text-[#333]">
+      <p className="text-sm font-bold text-peach">404</p>
+      <h1 className="mt-3 text-4xl font-medium text-foreground">That page is not on the map.</h1>
+      <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
         The address does not match a page on this site. The day, the commercial
         model and the integration notes are all still here.
       </p>
@@ -25,7 +25,7 @@ export default function NotFound() {
           href="/developer"
           className={cn(
             buttonVariants({ variant: "outline", size: "lg" }),
-            "h-11 rounded-full bg-white px-5 text-[15px] font-bold",
+            "h-11 rounded-full border-white/25 bg-transparent px-5 text-[15px] font-bold text-foreground hover:bg-white/10",
           )}
         >
           Developers

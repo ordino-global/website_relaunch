@@ -23,8 +23,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-GB" className="h-full antialiased">
-      <body className="flex min-h-full flex-col bg-paper text-ink">
+    <html lang="en-GB" className="dark h-full antialiased">
+      <body className="flex min-h-full flex-col bg-background text-foreground">
         <a
           href="#content"
           className="absolute -top-16 left-4 z-50 rounded-full bg-amber px-4 py-2 font-bold text-ink focus:top-4"

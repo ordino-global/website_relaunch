@@ -177,12 +177,12 @@ export default function HomePage() {
         <DeckBar />
       </section>
 
-      <section id="day" className="scroll-mt-20 bg-white">
+      <section id="day" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
           <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <div className="max-w-xl">
-              <p className="text-sm font-bold text-plum">The guest day</p>
-              <h2 className="mt-2 text-3xl font-normal text-ink md:text-5xl">
+              <p className="text-sm font-bold text-peach">The guest day</p>
+              <h2 className="mt-2 text-3xl font-normal text-foreground md:text-5xl">
                 One continuous day. The queue used to break it.
               </h2>
             </div>
@@ -193,27 +193,27 @@ export default function HomePage() {
           </div>
           <ol className="mt-10 grid gap-px overflow-hidden rounded-3xl border border-border bg-border md:grid-cols-4">
             {day.map((step) => (
-              <li key={step.n} className="bg-white px-6 py-7">
-                <p className="text-xs font-bold tracking-[0.14em] text-plum uppercase">
+              <li key={step.n} className="bg-card px-6 py-7">
+                <p className="text-xs font-bold tracking-[0.14em] text-peach uppercase">
                   {step.n} — {step.when}
                 </p>
-                <h3 className="mt-3 text-2xl font-normal text-ink">{step.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#333]">{step.body}</p>
+                <h3 className="mt-3 text-2xl font-normal text-foreground">{step.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{step.body}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      <section className="border-y border-border bg-paper">
+      <section className="border-y border-white/10 bg-white/[0.03]">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <h2 className="max-w-2xl text-3xl font-normal text-ink md:text-5xl">
+          <h2 className="max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             The same day, with the line taken out of the middle.
           </h2>
-          <div className="mt-8 overflow-hidden rounded-3xl border border-border bg-white">
+          <div className="mt-8 overflow-hidden rounded-3xl border border-white/10 bg-card">
             <div className="grid grid-cols-2 border-b border-border text-sm font-bold">
               <p className="px-5 py-4 text-muted-foreground md:px-7">Today</p>
-              <p className="border-l border-border px-5 py-4 text-plum-dark md:px-7">
+              <p className="border-l border-border px-5 py-4 text-peach md:px-7">
                 With Ordino
               </p>
             </div>
@@ -222,10 +222,10 @@ export default function HomePage() {
                 key={row.today}
                 className="grid grid-cols-1 border-b border-border last:border-b-0 md:grid-cols-2"
               >
-                <p className="px-5 py-5 text-sm leading-relaxed text-[#333] md:px-7">
+                <p className="px-5 py-5 text-sm leading-relaxed text-muted-foreground md:px-7">
                   {row.today}
                 </p>
-                <p className="border-t border-border px-5 py-5 text-sm leading-relaxed text-ink md:border-t-0 md:border-l md:px-7">
+                <p className="border-t border-border px-5 py-5 text-sm leading-relaxed text-foreground md:border-t-0 md:border-l md:px-7">
                   {row.ordino}
                 </p>
               </div>
@@ -234,10 +234,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="modes" className="scroll-mt-20 bg-white">
+      <section id="modes" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-plum">Modes</p>
-          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-ink md:text-5xl">
+          <p className="text-sm font-bold text-peach">Modes</p>
+          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             One reservation. Three ways through the day.
           </h2>
           <ol className="mt-10 divide-y divide-border border-y border-border">
@@ -245,37 +245,37 @@ export default function HomePage() {
               <li key={mode.name} className="grid gap-3 py-7 md:grid-cols-[8rem_14rem_1fr] md:items-baseline md:gap-8">
                 <span className="text-sm font-bold tracking-[0.14em] text-amber">{mode.n}</span>
                 <div>
-                  <h3 className="text-2xl font-normal text-plum-deep">{mode.name}</h3>
+                  <h3 className="text-2xl font-normal text-foreground">{mode.name}</h3>
                   <p className="text-sm font-semibold text-muted-foreground">{mode.aside}</p>
                 </div>
-                <p className="max-w-xl text-sm leading-relaxed text-[#333]">{mode.body}</p>
+                <p className="max-w-xl text-sm leading-relaxed text-muted-foreground">{mode.body}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      <section id="venues" className="scroll-mt-20 border-t border-border bg-paper">
+      <section id="venues" className="scroll-mt-20 border-t border-white/10 bg-white/[0.03]">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-plum">Venues</p>
-          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-ink md:text-5xl">
+          <p className="text-sm font-bold text-peach">Venues</p>
+          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             Theme parks, water parks, sports and culture.
           </h2>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#333]">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
             Ordino stays with virtual queuing, which is what keeps the ecosystem
             simpler. Ecommerce, the mobile app and park operations connect out of
             the box. Data streams into your CRM, CDP or middleware in real time.
           </p>
           <ul className="mt-10 grid gap-4 md:grid-cols-3">
             {venues.map((venue) => (
-              <li key={venue.name} className="rounded-3xl border border-border bg-white p-6">
-                <h3 className="text-2xl font-normal text-ink">{venue.name}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#333]">{venue.summary}</p>
+              <li key={venue.name} className="rounded-3xl border border-white/10 bg-card p-6">
+                <h3 className="text-2xl font-normal text-foreground">{venue.name}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{venue.summary}</p>
                 <ul className="mt-4 flex flex-wrap gap-2">
                   {venue.points.map((point) => (
                     <li
                       key={point}
-                      className="rounded-full bg-paper px-3 py-1 text-xs font-semibold text-ink"
+                      className="rounded-full bg-white/8 px-3 py-1 text-xs font-semibold text-foreground"
                     >
                       {point}
                     </li>
@@ -287,45 +287,45 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="why" className="scroll-mt-20 bg-white">
+      <section id="why" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-plum">Why Ordino</p>
-          <h2 className="mt-2 max-w-xl text-3xl font-normal text-ink md:text-5xl">
+          <p className="text-sm font-bold text-peach">Why Ordino</p>
+          <h2 className="mt-2 max-w-xl text-3xl font-normal text-foreground md:text-5xl">
             Four decades in the queue. One speciality.
           </h2>
           <ol className="mt-10 grid gap-8 md:grid-cols-3">
             {pillars.map((pillar) => (
               <li key={pillar.title}>
-                <p className="text-sm font-bold tracking-[0.14em] text-plum">{pillar.index}</p>
-                <h3 className="mt-2 text-2xl font-normal text-plum-deep">{pillar.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#333]">{pillar.body}</p>
+                <p className="text-sm font-bold tracking-[0.14em] text-peach">{pillar.index}</p>
+                <h3 className="mt-2 text-2xl font-normal text-foreground">{pillar.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{pillar.body}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      <section className="border-t border-border bg-paper">
+      <section className="border-t border-white/10 bg-white/[0.03]">
         <div className="mx-auto grid max-w-6xl gap-4 px-5 py-16 md:grid-cols-2">
           <Link
             href="/pricing"
-            className="group rounded-[28px] border border-border bg-white p-7 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
+            className="group rounded-[28px] border border-white/10 bg-card p-7 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
           >
-            <p className="text-sm font-bold text-plum">01 — Pricing</p>
-            <h2 className="mt-3 text-3xl font-normal text-ink">
+            <p className="text-sm font-bold text-peach">01 — Pricing</p>
+            <h2 className="mt-3 text-3xl font-normal text-foreground">
               No revenue share. No surprises.
             </h2>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-[#333]">
+            <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
               A SaaS agreement sized to the venue. The features you switch on are
               part of the model.
             </p>
-            <span className="mt-6 inline-block text-sm font-bold text-plum-dark group-hover:underline">
+            <span className="mt-6 inline-block text-sm font-bold text-peach group-hover:underline">
               See how a proposal is built
             </span>
           </Link>
           <Link
             href="/developer"
-            className="group rounded-[28px] bg-ink p-7 text-white focus-visible:ring-3 focus-visible:ring-amber/70 focus-visible:outline-none"
+            className="group rounded-[28px] border border-white/10 bg-ink p-7 text-white focus-visible:ring-3 focus-visible:ring-amber/70 focus-visible:outline-none"
           >
             <p className="text-sm font-bold text-peach">02 — Developers</p>
             <h2 className="mt-3 text-3xl font-normal">
@@ -342,20 +342,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="demo" className="scroll-mt-20 border-t border-border bg-white">
+      <section id="demo" className="scroll-mt-20 border-t border-white/10">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[0.85fr_1.15fr] md:py-20">
           <div>
-            <p className="text-sm font-bold text-plum">Get in touch</p>
-            <h2 className="mt-2 text-4xl font-normal leading-tight text-ink">
+            <p className="text-sm font-bold text-peach">Get in touch</p>
+            <h2 className="mt-2 text-4xl font-normal leading-tight text-foreground">
               Ordino. Moving experiences.
             </h2>
-            <p className="mt-4 max-w-md text-base leading-relaxed text-[#333]">
+            <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
               Tell us the venue and what you want from the day — premium revenue,
               smoother flow, a fairer accessible experience, or a cleaner fit with
               the stack. We reply from the same address.
             </p>
           </div>
-          <div className="rounded-[28px] border border-border bg-paper p-5 sm:p-7">
+          <div className="rounded-[28px] border border-white/10 bg-card p-5 sm:p-7">
             <DemoForm />
           </div>
         </div>

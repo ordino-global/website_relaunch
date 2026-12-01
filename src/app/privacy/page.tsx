@@ -86,15 +86,15 @@ const sections = [
 export default function PrivacyPage() {
   return (
     <article className="mx-auto max-w-3xl px-5 py-16">
-      <p className="text-sm font-bold text-plum">Ordino Global Ltd</p>
-      <h1 className="mt-2 text-4xl font-medium text-ink">Privacy policy</h1>
+      <p className="text-sm font-bold text-peach">Ordino Global Ltd</p>
+      <h1 className="mt-2 text-4xl font-medium text-foreground">Privacy policy</h1>
       <p className="mt-3 text-sm text-muted-foreground">Last updated 15 April 2026</p>
       <div className="mt-10 space-y-8">
         {sections.map((section) => (
           <section key={section.title}>
-            <h2 className="text-xl font-bold text-ink">{section.title}</h2>
+            <h2 className="text-xl font-bold text-foreground">{section.title}</h2>
             {section.paragraphs.map((paragraph) => (
-              <p key={paragraph} className="mt-3 text-sm leading-relaxed text-[#333]">
+              <p key={paragraph} className="mt-3 text-sm leading-relaxed text-muted-foreground">
                 {paragraph}
               </p>
             ))}

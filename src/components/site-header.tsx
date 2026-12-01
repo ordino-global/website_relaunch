@@ -30,7 +30,7 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/80 bg-white/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#070a16]/80 backdrop-blur-md">
       <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-4 px-5 py-2">
         <Link href="/" className="shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
           <Logo priority />
@@ -42,8 +42,8 @@ export function SiteHeader() {
               href={item.href}
               aria-current={current(pathname, item.href) ? "page" : undefined}
               className={cn(
-                "text-sm font-bold text-ink/80 hover:text-ink",
-                current(pathname, item.href) && "text-plum-dark",
+                "text-sm font-bold text-foreground/75 hover:text-foreground",
+                current(pathname, item.href) && "text-peach",
               )}
             >
               {item.label}
@@ -57,11 +57,11 @@ export function SiteHeader() {
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
               aria-label="Open menu"
-              className="inline-flex size-11 items-center justify-center rounded-full border border-border bg-white text-ink lg:hidden"
+              className="inline-flex size-11 items-center justify-center rounded-full border border-white/15 bg-white/5 text-foreground lg:hidden"
             >
               <Menu className="size-5" />
             </SheetTrigger>
-            <SheetContent side="right" className="bg-paper">
+            <SheetContent side="right" className="border-white/10 bg-card">
               <SheetHeader>
                 <SheetTitle className="font-sans text-lg font-bold">Ordino</SheetTitle>
               </SheetHeader>
@@ -71,7 +71,7 @@ export function SiteHeader() {
                     key={item.href}
                     href={item.href}
                     onClick={() => setOpen(false)}
-                    className="border-b border-border py-4 text-lg font-bold text-ink"
+                    className="border-b border-white/10 py-4 text-lg font-bold text-foreground"
                   >
                     {item.label}
                   </Link>

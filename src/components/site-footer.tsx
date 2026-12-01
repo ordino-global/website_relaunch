@@ -5,7 +5,7 @@ import { company, contactEmail, nav } from "@/lib/site";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-white">
+    <footer className="bg-background">
       <DeckBar />
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
@@ -17,19 +17,19 @@ export function SiteFooter() {
         </div>
         <nav aria-label="Footer" className="flex flex-col gap-2 text-sm font-semibold">
           {nav.map((item) => (
-            <Link key={item.href} href={item.href} className="text-ink hover:text-plum-dark">
+            <Link key={item.href} href={item.href} className="text-foreground/80 hover:text-peach">
               {item.label}
             </Link>
           ))}
-          <Link href="/privacy" className="text-ink hover:text-plum-dark">
+          <Link href="/privacy" className="text-foreground/80 hover:text-peach">
             Privacy
           </Link>
         </nav>
         <div className="text-sm leading-relaxed text-muted-foreground">
-          <p className="font-bold text-ink">{company.name}</p>
+          <p className="font-bold text-foreground">{company.name}</p>
           <p className="mt-1">Company No. {company.number}</p>
           <p className="mt-2">{company.address}</p>
-          <a className="mt-3 inline-block font-bold text-plum-dark" href={`mailto:${contactEmail}`}>
+          <a className="mt-3 inline-block font-bold text-peach" href={`mailto:${contactEmail}`}>
             {contactEmail}
           </a>
         </div>
