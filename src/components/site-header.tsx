@@ -22,7 +22,7 @@ function current(pathname: string, href: string) {
 
 const demoClass = cn(
   buttonVariants({ size: "lg" }),
-  "h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-[#f0a428]",
+  "h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-amber-hover",
 );
 
 export function SiteHeader() {
@@ -30,7 +30,7 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#070a16]/80 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-border bg-header/80 backdrop-blur-md">
       <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-4 px-5 py-2">
         <Link href="/" className="shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
           <Logo priority />
@@ -42,8 +42,8 @@ export function SiteHeader() {
               href={item.href}
               aria-current={current(pathname, item.href) ? "page" : undefined}
               className={cn(
-                "text-sm font-bold text-foreground/75 hover:text-foreground",
-                current(pathname, item.href) && "text-peach",
+                "text-sm font-bold text-nav hover:text-nav-hover",
+                current(pathname, item.href) && "text-nav-active",
               )}
             >
               {item.label}
@@ -57,11 +57,11 @@ export function SiteHeader() {
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
               aria-label="Open menu"
-              className="inline-flex size-11 items-center justify-center rounded-full border border-white/15 bg-white/5 text-foreground lg:hidden"
+              className="inline-flex size-11 items-center justify-center rounded-full border border-hairline bg-chip text-foreground lg:hidden"
             >
               <Menu className="size-5" />
             </SheetTrigger>
-            <SheetContent side="right" className="border-white/10 bg-card">
+            <SheetContent side="right" className="border-border bg-card">
               <SheetHeader>
                 <SheetTitle className="font-sans text-lg font-bold">Ordino</SheetTitle>
               </SheetHeader>
@@ -71,7 +71,7 @@ export function SiteHeader() {
                     key={item.href}
                     href={item.href}
                     onClick={() => setOpen(false)}
-                    className="border-b border-white/10 py-4 text-lg font-bold text-foreground"
+                    className="border-b border-border py-4 text-lg font-bold text-foreground"
                   >
                     {item.label}
                   </Link>

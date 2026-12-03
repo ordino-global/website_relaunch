@@ -44,16 +44,28 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
-  --color-ink: #1c244b;
-  --color-amber: #fcb140;
-  --color-coral: #f15d3e;
-  --color-magenta: #dc237c;
-  --color-plum: #92278f;
-  --color-plum-deep: #7a297a;
-  --color-plum-dark: #6e0f6c;
-  --color-signal: #ef4136;
-  --color-peach: #ffbc7d;
-  --color-paper: #fff8f3;
+  --color-ink: var(--ink);
+  --color-amber: var(--amber);
+  --color-amber-hover: var(--amber-hover);
+  --color-coral: var(--coral);
+  --color-magenta: var(--magenta);
+  --color-plum: var(--plum);
+  --color-plum-deep: var(--plum-deep);
+  --color-plum-dark: var(--plum-dark);
+  --color-signal: var(--signal);
+  --color-peach: var(--peach);
+  --color-paper: var(--paper);
+  --color-eyebrow: var(--eyebrow);
+  --color-nav: var(--nav);
+  --color-nav-hover: var(--nav-hover);
+  --color-nav-active: var(--nav-active);
+  --color-link: var(--link);
+  --color-link-hover: var(--link-hover);
+  --color-header: var(--header);
+  --color-raised: var(--raised);
+  --color-band: var(--band);
+  --color-chip: var(--chip);
+  --color-hairline: var(--hairline);
   --font-mono: var(--font-geist-mono);
   --font-heading: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
@@ -94,9 +106,34 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+/* ── Ordino (current) ─────────────────────────────────────────── */
 :root,
-.dark {
+[data-flavor="ordino"] {
   --font-sans: "Silka", ui-sans-serif, system-ui, sans-serif;
+
+  --ink: #1c244b;
+  --amber: #fcb140;
+  --amber-hover: #f0a428;
+  --coral: #f15d3e;
+  --magenta: #dc237c;
+  --plum: #92278f;
+  --plum-deep: #7a297a;
+  --plum-dark: #6e0f6c;
+  --signal: #ef4136;
+  --peach: #ffbc7d;
+  --paper: #fff8f3;
+  --eyebrow: #ffbc7d;
+  --nav: rgba(244, 241, 236, 0.75);
+  --nav-hover: #f4f1ec;
+  --nav-active: #ffbc7d;
+  --link: #ffbc7d;
+  --link-hover: #ffd0a0;
+  --header: #070a16;
+  --raised: #161d33;
+  --band: rgba(255, 255, 255, 0.03);
+  --chip: rgba(255, 255, 255, 0.08);
+  --hairline: rgba(255, 255, 255, 0.12);
+
   --background: #070a16;
   --foreground: #f4f1ec;
   --card: #101628;
@@ -129,6 +166,144 @@
   --sidebar-accent-foreground: #f4f1ec;
   --sidebar-border: rgba(255, 255, 255, 0.12);
   --sidebar-ring: #e7b0e4;
+
+  --selection-bg: #fcb140;
+  --selection-fg: #1c244b;
+  --hero-scrim: linear-gradient(
+    100deg,
+    rgba(28, 36, 75, 0.88) 0%,
+    rgba(28, 36, 75, 0.62) 38%,
+    rgba(28, 36, 75, 0.18) 72%,
+    rgba(28, 36, 75, 0.28) 100%
+  );
+  --brand-gradient: linear-gradient(
+    118deg,
+    #fcb140 0%,
+    #f15d3e 32%,
+    #dc237c 62%,
+    #7a297a 100%
+  );
+  --deck-globe: radial-gradient(
+    circle at center,
+    rgba(252, 177, 64, 0.1) 0%,
+    rgba(220, 35, 124, 0.07) 42%,
+    rgba(146, 39, 143, 0.05) 68%,
+    rgba(7, 10, 22, 0) 88%
+  );
+  --deck-bar: linear-gradient(
+    90deg,
+    #e49051 0%,
+    #c37173 22%,
+    #9b458d 40%,
+    #933a90 50%,
+    #b2507b 68%,
+    #e07e59 88%,
+    #ec8a4e 100%
+  );
+}
+
+/* ── Flumina (enterprise refresh) ─────────────────────────────── */
+[data-flavor="flumina"] {
+  --ink: #08152f;
+  --amber: #c08a47;
+  --amber-hover: #d19a59;
+  --coral: #2f8a84;
+  --magenta: #2f8a84;
+  --plum: #17284a;
+  --plum-deep: #102042;
+  --plum-dark: #08152f;
+  --signal: #c08a47;
+  --peach: #2f8a84;
+  --paper: #f5f5f2;
+  --eyebrow: #c08a47;
+  --nav: #d7dce3;
+  --nav-hover: #f5f5f2;
+  --nav-active: #2f8a84;
+  --link: #2f8a84;
+  --link-hover: #49a6a0;
+  --header: #08152f;
+  --raised: #17284a;
+  --band: #0c1a38;
+  --chip: #17284a;
+  --hairline: #2b3a58;
+
+  --background: #08152f;
+  --foreground: #f5f5f2;
+  --card: #102042;
+  --card-foreground: #f5f5f2;
+  --popover: #17284a;
+  --popover-foreground: #f5f5f2;
+  --primary: #f5f5f2;
+  --primary-foreground: #08152f;
+  --secondary: #c08a47;
+  --secondary-foreground: #08152f;
+  --muted: #17284a;
+  --muted-foreground: #b5bec9;
+  --accent: #17284a;
+  --accent-foreground: #f5f5f2;
+  --destructive: #c45c4a;
+  --border: #2b3a58;
+  --input: #2b3a58;
+  --ring: #2f8a84;
+  --chart-1: #c08a47;
+  --chart-2: #2f8a84;
+  --chart-3: #b5bec9;
+  --chart-4: #17284a;
+  --chart-5: #08152f;
+  --sidebar: #102042;
+  --sidebar-foreground: #f5f5f2;
+  --sidebar-primary: #c08a47;
+  --sidebar-primary-foreground: #08152f;
+  --sidebar-accent: #17284a;
+  --sidebar-accent-foreground: #f5f5f2;
+  --sidebar-border: #2b3a58;
+  --sidebar-ring: #2f8a84;
+
+  --selection-bg: #c08a47;
+  --selection-fg: #08152f;
+  /* Keep photography bright — lighter scrim than Ordino navy wash */
+  --hero-scrim: linear-gradient(
+    100deg,
+    rgba(8, 21, 47, 0.72) 0%,
+    rgba(8, 21, 47, 0.48) 38%,
+    rgba(8, 21, 47, 0.12) 72%,
+    rgba(8, 21, 47, 0.22) 100%
+  );
+  --brand-gradient: linear-gradient(
+    118deg,
+    #c08a47 0%,
+    #2f8a84 48%,
+    #17284a 100%
+  );
+  --deck-globe: radial-gradient(
+    circle at center,
+    rgba(192, 138, 71, 0.1) 0%,
+    rgba(47, 138, 132, 0.07) 42%,
+    rgba(23, 40, 74, 0.05) 68%,
+    rgba(8, 21, 47, 0) 88%
+  );
+  --deck-bar: linear-gradient(
+    90deg,
+    #c08a47 0%,
+    #2f8a84 45%,
+    #17284a 78%,
+    #08152f 100%
+  );
+}
+
+/* Light surfaces (ivory / paper): body text uses midnight ink */
+.surface-light {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.surface-light .text-foreground,
+.surface-light .text-muted-foreground {
+  color: var(--ink);
+}
+
+.surface-light .text-muted-foreground {
+  opacity: 0.72;
 }
 
 @layer base {
@@ -144,8 +319,8 @@
     font-feature-settings: "ss01" on;
   }
   ::selection {
-    background: #fcb140;
-    color: #1c244b;
+    background: var(--selection-bg);
+    color: var(--selection-fg);
   }
 }
 
@@ -156,13 +331,11 @@
 }
 
 .brand-gradient {
-  background-image: linear-gradient(
-    118deg,
-    #fcb140 0%,
-    #f15d3e 32%,
-    #dc237c 62%,
-    #7a297a 100%
-  );
+  background-image: var(--brand-gradient);
+}
+
+.hero-scrim {
+  background-image: var(--hero-scrim);
 }
 
 /* Deck globe, held as a soft brand glow so the page stays dark. The centre sits on the top-right corner. */
@@ -174,13 +347,7 @@
   top: calc(var(--globe) / -2);
   right: calc(var(--globe) / -2);
   border-radius: 9999px;
-  background: radial-gradient(
-    circle at center,
-    rgba(252, 177, 64, 0.1) 0%,
-    rgba(220, 35, 124, 0.07) 42%,
-    rgba(146, 39, 143, 0.05) 68%,
-    rgba(7, 10, 22, 0) 88%
-  );
+  background: var(--deck-globe);
   pointer-events: none;
 }
 
@@ -200,14 +367,5 @@
 
 .deck-bar {
   height: 22px;
-  background-image: linear-gradient(
-    90deg,
-    #e49051 0%,
-    #c37173 22%,
-    #9b458d 40%,
-    #933a90 50%,
-    #b2507b 68%,
-    #e07e59 88%,
-    #ec8a4e 100%
-  );
+  background-image: var(--deck-bar);
 }

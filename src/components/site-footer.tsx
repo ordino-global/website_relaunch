@@ -17,11 +17,11 @@ export function SiteFooter() {
         </div>
         <nav aria-label="Footer" className="flex flex-col gap-2 text-sm font-semibold">
           {nav.map((item) => (
-            <Link key={item.href} href={item.href} className="text-foreground/80 hover:text-peach">
+            <Link key={item.href} href={item.href} className="text-foreground/80 hover:text-link">
               {item.label}
             </Link>
           ))}
-          <Link href="/privacy" className="text-foreground/80 hover:text-peach">
+          <Link href="/privacy" className="text-foreground/80 hover:text-link">
             Privacy
           </Link>
         </nav>
@@ -29,7 +29,7 @@ export function SiteFooter() {
           <p className="font-bold text-foreground">{company.name}</p>
           <p className="mt-1">Company No. {company.number}</p>
           <p className="mt-2">{company.address}</p>
-          <a className="mt-3 inline-block font-bold text-peach" href={`mailto:${contactEmail}`}>
+          <a className="text-link hover:text-link-hover mt-3 inline-block font-bold" href={`mailto:${contactEmail}`}>
             {contactEmail}
           </a>
         </div>

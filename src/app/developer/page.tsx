@@ -66,7 +66,7 @@ export default function DeveloperPage() {
       <section className="relative overflow-hidden">
         <DeckGlobe size="sm" />
         <div className="relative mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold tracking-wide text-peach">Developers</p>
+          <p className="text-sm font-bold tracking-wide text-eyebrow">Developers</p>
           <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-foreground md:text-6xl">
             The queue, inside the stack you already run.
           </h1>
@@ -88,7 +88,7 @@ export default function DeveloperPage() {
         <div className="mt-8 grid gap-4 lg:grid-cols-[1fr_220px_1fr] lg:items-center">
           <ul className="grid gap-3">
             {neighbours.slice(0, 3).map((item) => (
-              <li key={item.name} className="rounded-2xl border border-white/10 bg-card px-5 py-4">
+              <li key={item.name} className="rounded-2xl border border-border bg-card px-5 py-4">
                 <p className="font-bold text-foreground">{item.name}</p>
                 <p className="text-sm text-muted-foreground">{item.detail}</p>
               </li>
@@ -101,7 +101,7 @@ export default function DeveloperPage() {
           </div>
           <ul className="grid gap-3">
             {neighbours.slice(3).map((item) => (
-              <li key={item.name} className="rounded-2xl border border-white/10 bg-card px-5 py-4">
+              <li key={item.name} className="rounded-2xl border border-border bg-card px-5 py-4">
                 <p className="font-bold text-foreground">{item.name}</p>
                 <p className="text-sm text-muted-foreground">{item.detail}</p>
               </li>
@@ -110,12 +110,12 @@ export default function DeveloperPage() {
         </div>
       </section>
 
-      <section className="border-y border-white/10 bg-white/[0.03]">
+      <section className="border-y border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-14">
           <h2 className="text-2xl font-medium text-foreground">What crosses the boundary</h2>
           <ul className="mt-6 grid gap-4 md:grid-cols-2">
             {crosses.map((item) => (
-              <li key={item.title} className="rounded-3xl border border-white/10 bg-card p-6">
+              <li key={item.title} className="rounded-3xl border border-border bg-card p-6">
                 <h3 className="text-xl font-bold text-foreground">{item.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
               </li>
@@ -139,16 +139,16 @@ export default function DeveloperPage() {
           </span>
         </div>
         <div className="mt-6 grid gap-4 lg:grid-cols-2">
-          <figure className="overflow-hidden rounded-3xl border border-white/10 bg-ink text-white">
-            <figcaption className="border-b border-white/10 px-5 py-3 text-sm font-bold text-peach">
+          <figure className="overflow-hidden rounded-3xl border border-border bg-ink text-white">
+            <figcaption className="border-b border-border px-5 py-3 text-sm font-bold text-eyebrow">
               A reservation, as partners model it
             </figcaption>
             <pre className="overflow-x-auto px-5 py-5 text-sm leading-relaxed">
               <code>{reservation}</code>
             </pre>
           </figure>
-          <figure className="overflow-hidden rounded-3xl border border-white/10 bg-ink text-white">
-            <figcaption className="border-b border-white/10 px-5 py-3 text-sm font-bold text-peach">
+          <figure className="overflow-hidden rounded-3xl border border-border bg-ink text-white">
+            <figcaption className="border-b border-border px-5 py-3 text-sm font-bold text-eyebrow">
               A state change on the feed
             </figcaption>
             <pre className="overflow-x-auto px-5 py-5 text-sm leading-relaxed">
@@ -157,16 +157,16 @@ export default function DeveloperPage() {
           </figure>
         </div>
         <ul className="mt-6 grid gap-3 text-sm leading-relaxed text-muted-foreground md:grid-cols-3">
-          <li className="rounded-2xl border border-white/10 bg-card p-5">
+          <li className="rounded-2xl border border-border bg-card p-5">
             <span className="font-bold text-foreground">Retries are safe.</span> A repeated
             write must not create a second reservation for the same guest and window.
           </li>
-          <li className="rounded-2xl border border-white/10 bg-card p-5">
+          <li className="rounded-2xl border border-border bg-card p-5">
             <span className="font-bold text-foreground">The feed is live.</span> Return
             windows and capacity changes are for the moment they happen, not a
             nightly file.
           </li>
-          <li className="rounded-2xl border border-white/10 bg-card p-5">
+          <li className="rounded-2xl border border-border bg-card p-5">
             <span className="font-bold text-foreground">Access is a field.</span> ADApt is
             on the reservation, so an accessible party is not a parallel process in
             another tool.
@@ -176,7 +176,7 @@ export default function DeveloperPage() {
           href="/#demo"
           className={cn(
             buttonVariants({ size: "lg" }),
-            "mt-8 h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-[#f0a428]",
+            "mt-8 h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-amber-hover",
           )}
         >
           Talk to us about your stack

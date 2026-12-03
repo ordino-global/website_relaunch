@@ -117,7 +117,7 @@ const pillars = [
 
 const amberLink = cn(
   buttonVariants({ size: "lg" }),
-  "h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-[#f0a428]",
+  "h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-amber-hover",
 );
 const photoLink = cn(
   buttonVariants({ variant: "outline", size: "lg" }),
@@ -136,12 +136,9 @@ export default function HomePage() {
           sizes="100vw"
           className="object-cover object-[center_48%]"
         />
-        <div
-          aria-hidden
-          className="absolute inset-0 bg-[linear-gradient(100deg,rgba(28,36,75,0.88)_0%,rgba(28,36,75,0.62)_38%,rgba(28,36,75,0.18)_72%,rgba(28,36,75,0.28)_100%)]"
-        />
+        <div aria-hidden className="hero-scrim absolute inset-0" />
         <div className="relative mx-auto flex min-h-[calc(100svh-4.75rem)] max-w-6xl flex-col justify-end px-5 pt-16 pb-8 md:justify-center md:pb-16">
-          <p className="text-sm font-bold tracking-[0.16em] text-peach uppercase">
+          <p className="text-sm font-bold tracking-[0.16em] text-eyebrow uppercase">
             Ordino Park Platform
           </p>
           <h1 className="mt-4 max-w-3xl text-4xl leading-[1.02] font-normal text-white sm:text-6xl md:text-7xl">
@@ -181,7 +178,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
           <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <div className="max-w-xl">
-              <p className="text-sm font-bold text-peach">The guest day</p>
+              <p className="text-sm font-bold text-eyebrow">The guest day</p>
               <h2 className="mt-2 text-3xl font-normal text-foreground md:text-5xl">
                 One continuous day. The queue used to break it.
               </h2>
@@ -194,7 +191,7 @@ export default function HomePage() {
           <ol className="mt-10 grid gap-px overflow-hidden rounded-3xl border border-border bg-border md:grid-cols-4">
             {day.map((step) => (
               <li key={step.n} className="bg-card px-6 py-7">
-                <p className="text-xs font-bold tracking-[0.14em] text-peach uppercase">
+                <p className="text-xs font-bold tracking-[0.14em] text-eyebrow uppercase">
                   {step.n} — {step.when}
                 </p>
                 <h3 className="mt-3 text-2xl font-normal text-foreground">{step.title}</h3>
@@ -205,15 +202,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="border-y border-white/10 bg-white/[0.03]">
+      <section className="border-y border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
           <h2 className="max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             The same day, with the line taken out of the middle.
           </h2>
-          <div className="mt-8 overflow-hidden rounded-3xl border border-white/10 bg-card">
+          <div className="mt-8 overflow-hidden rounded-3xl border border-border bg-card">
             <div className="grid grid-cols-2 border-b border-border text-sm font-bold">
               <p className="px-5 py-4 text-muted-foreground md:px-7">Today</p>
-              <p className="border-l border-border px-5 py-4 text-peach md:px-7">
+              <p className="border-l border-border px-5 py-4 text-eyebrow md:px-7">
                 With Ordino
               </p>
             </div>
@@ -236,7 +233,7 @@ export default function HomePage() {
 
       <section id="modes" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-peach">Modes</p>
+          <p className="text-sm font-bold text-eyebrow">Modes</p>
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             One reservation. Three ways through the day.
           </h2>
@@ -255,9 +252,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="venues" className="scroll-mt-20 border-t border-white/10 bg-white/[0.03]">
+      <section id="venues" className="scroll-mt-20 border-t border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-peach">Venues</p>
+          <p className="text-sm font-bold text-eyebrow">Venues</p>
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             Theme parks, water parks, sports and culture.
           </h2>
@@ -268,14 +265,14 @@ export default function HomePage() {
           </p>
           <ul className="mt-10 grid gap-4 md:grid-cols-3">
             {venues.map((venue) => (
-              <li key={venue.name} className="rounded-3xl border border-white/10 bg-card p-6">
+              <li key={venue.name} className="rounded-3xl border border-border bg-card p-6">
                 <h3 className="text-2xl font-normal text-foreground">{venue.name}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{venue.summary}</p>
                 <ul className="mt-4 flex flex-wrap gap-2">
                   {venue.points.map((point) => (
                     <li
                       key={point}
-                      className="rounded-full bg-white/8 px-3 py-1 text-xs font-semibold text-foreground"
+                      className="rounded-full bg-chip px-3 py-1 text-xs font-semibold text-foreground"
                     >
                       {point}
                     </li>
@@ -289,14 +286,14 @@ export default function HomePage() {
 
       <section id="why" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-peach">Why Ordino</p>
+          <p className="text-sm font-bold text-eyebrow">Why Ordino</p>
           <h2 className="mt-2 max-w-xl text-3xl font-normal text-foreground md:text-5xl">
             Four decades in the queue. One speciality.
           </h2>
           <ol className="mt-10 grid gap-8 md:grid-cols-3">
             {pillars.map((pillar) => (
               <li key={pillar.title}>
-                <p className="text-sm font-bold tracking-[0.14em] text-peach">{pillar.index}</p>
+                <p className="text-sm font-bold tracking-[0.14em] text-eyebrow">{pillar.index}</p>
                 <h3 className="mt-2 text-2xl font-normal text-foreground">{pillar.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{pillar.body}</p>
               </li>
@@ -305,13 +302,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="border-t border-white/10 bg-white/[0.03]">
+      <section className="border-t border-border bg-band">
         <div className="mx-auto grid max-w-6xl gap-4 px-5 py-16 md:grid-cols-2">
           <Link
             href="/pricing"
-            className="group rounded-[28px] border border-white/10 bg-card p-7 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
+            className="group rounded-[28px] border border-border bg-card p-7 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
           >
-            <p className="text-sm font-bold text-peach">01 — Pricing</p>
+            <p className="text-sm font-bold text-eyebrow">01 — Pricing</p>
             <h2 className="mt-3 text-3xl font-normal text-foreground">
               No revenue share. No surprises.
             </h2>
@@ -319,19 +316,19 @@ export default function HomePage() {
               A SaaS agreement sized to the venue. The features you switch on are
               part of the model.
             </p>
-            <span className="mt-6 inline-block text-sm font-bold text-peach group-hover:underline">
+            <span className="mt-6 inline-block text-sm font-bold text-link group-hover:underline">
               See how a proposal is built
             </span>
           </Link>
           <Link
             href="/developer"
-            className="group rounded-[28px] border border-white/10 bg-ink p-7 text-white focus-visible:ring-3 focus-visible:ring-amber/70 focus-visible:outline-none"
+            className="group rounded-[28px] border border-border bg-ink p-7 text-paper focus-visible:ring-3 focus-visible:ring-amber/70 focus-visible:outline-none"
           >
-            <p className="text-sm font-bold text-peach">02 — Developers</p>
+            <p className="text-sm font-bold text-eyebrow">02 — Developers</p>
             <h2 className="mt-3 text-3xl font-normal">
               Beside the stack you already run.
             </h2>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-white/80">
+            <p className="mt-3 max-w-md text-sm leading-relaxed text-paper/80">
               Ticketing, the app, kiosks, wearables, operations, CRM and CDP.
               Ordino is the queue.
             </p>
@@ -342,10 +339,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="demo" className="scroll-mt-20 border-t border-white/10">
+      <section id="demo" className="scroll-mt-20 border-t border-border">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[0.85fr_1.15fr] md:py-20">
           <div>
-            <p className="text-sm font-bold text-peach">Get in touch</p>
+            <p className="text-sm font-bold text-eyebrow">Get in touch</p>
             <h2 className="mt-2 text-4xl font-normal leading-tight text-foreground">
               Ordino. Moving experiences.
             </h2>
@@ -355,7 +352,7 @@ export default function HomePage() {
               the stack. We reply from the same address.
             </p>
           </div>
-          <div className="rounded-[28px] border border-white/10 bg-card p-5 sm:p-7">
+          <div className="rounded-[28px] border border-border bg-card p-5 sm:p-7">
             <DemoForm />
           </div>
         </div>

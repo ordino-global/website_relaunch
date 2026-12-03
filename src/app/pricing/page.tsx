@@ -97,7 +97,7 @@ export default function PricingPage() {
       <section className="relative overflow-hidden">
         <DeckGlobe size="sm" />
         <div className="relative mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold tracking-wide text-peach">Pricing</p>
+          <p className="text-sm font-bold tracking-wide text-eyebrow">Pricing</p>
           <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-foreground md:text-6xl">
             No revenue share. No surprises.
           </h1>
@@ -117,10 +117,10 @@ export default function PricingPage() {
         </p>
         <ul className="mt-6 grid gap-4 lg:grid-cols-3">
           {shapes.map((shape) => (
-            <li key={shape.name} className="overflow-hidden rounded-3xl border border-white/10 bg-card">
+            <li key={shape.name} className="overflow-hidden rounded-3xl border border-border bg-card">
               <div className={cn("h-2", shape.accent)} />
               <div className="p-6">
-                <p className="text-sm font-bold text-peach">{shape.fit}</p>
+                <p className="text-sm font-bold text-eyebrow">{shape.fit}</p>
                 <h3 className="mt-1 text-2xl font-bold text-foreground">{shape.name}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{shape.body}</p>
               </div>
@@ -129,17 +129,17 @@ export default function PricingPage() {
         </ul>
       </section>
 
-      <section className="border-y border-white/10 bg-white/[0.03]">
+      <section className="border-y border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-14">
           <h2 className="text-2xl font-medium text-foreground">What the agreement covers</h2>
-          <div className="mt-6 overflow-x-auto">
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-border bg-card">
             <table className="w-full min-w-[640px] border-separate border-spacing-0 text-left text-sm">
               <thead>
-                <tr className="text-foreground">
-                  <th className="border-b border-border py-3 pr-4 font-bold">Capability</th>
-                  <th className="border-b border-border px-4 py-3 font-bold">Seasonal</th>
-                  <th className="border-b border-border px-4 py-3 font-bold">Estate</th>
-                  <th className="border-b border-border px-4 py-3 font-bold">Event</th>
+                <tr className="text-eyebrow">
+                  <th className="border-b border-border bg-card py-3 pr-4 font-bold">Capability</th>
+                  <th className="border-b border-border bg-card px-4 py-3 font-bold">Seasonal</th>
+                  <th className="border-b border-border bg-card px-4 py-3 font-bold">Estate</th>
+                  <th className="border-b border-border bg-card px-4 py-3 font-bold">Event</th>
                 </tr>
               </thead>
               <tbody>
@@ -151,7 +151,7 @@ export default function PricingPage() {
                         className={cn(
                           "border-b border-border py-3 align-top",
                           index === 0 ? "pr-4 font-semibold text-foreground" : "px-4 text-muted-foreground",
-                          cell === "Built for this" && "font-bold text-peach",
+                          cell === "Built for this" && "font-bold text-eyebrow",
                         )}
                       >
                         {cell}
@@ -169,7 +169,7 @@ export default function PricingPage() {
         <h2 className="text-2xl font-medium text-foreground">How a proposal is built</h2>
         <ol className="mt-6 grid gap-4 md:grid-cols-2">
           {steps.map((step) => (
-            <li key={step.n} className="rounded-3xl border border-white/10 bg-card p-6">
+            <li key={step.n} className="rounded-3xl border border-border bg-card p-6">
               <span className="text-sm font-black text-amber">{step.n}</span>
               <h3 className="mt-2 text-xl font-bold text-foreground">{step.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{step.body}</p>
@@ -178,7 +178,7 @@ export default function PricingPage() {
         </ol>
       </section>
 
-      <section className="border-t border-white/10">
+      <section className="border-t border-border">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[0.8fr_1.2fr]">
           <div>
             <h2 className="text-2xl font-medium text-foreground">Questions we get first</h2>
@@ -190,7 +190,7 @@ export default function PricingPage() {
               href="/#demo"
               className={cn(
                 buttonVariants({ size: "lg" }),
-                "mt-6 h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-[#f0a428]",
+                "mt-6 h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-amber-hover",
               )}
             >
               Request a proposal

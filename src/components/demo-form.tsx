@@ -18,7 +18,7 @@ type Field = "name" | "email" | "venue";
 type Errors = Partial<Record<Field, string>>;
 
 const fieldClass =
-  "h-11 rounded-xl border-white/15 bg-white/5 px-3 text-base text-foreground md:text-sm";
+  "h-11 rounded-xl border-hairline bg-chip px-3 text-base text-foreground md:text-sm";
 
 export function DemoForm() {
   const [errors, setErrors] = useState<Errors>({});
@@ -139,7 +139,7 @@ export function DemoForm() {
             id="role"
             name="role"
             defaultValue="operator"
-            className="h-11 w-full rounded-xl border border-white/15 bg-white/5 px-3 text-sm text-foreground outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
+            className="h-11 w-full rounded-xl border border-hairline bg-chip px-3 text-sm text-foreground outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
           >
             <option value="operator">Operator</option>
             <option value="commercial">Commercial</option>
@@ -154,9 +154,9 @@ export function DemoForm() {
           {topics.map(([value, label]) => (
             <label
               key={value}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-2 text-sm font-semibold has-checked:border-peach has-checked:bg-white/10"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-hairline bg-chip px-3 py-2 text-sm font-semibold has-checked:border-link has-checked:bg-raised"
             >
-              <input type="checkbox" name="topic" value={value} className="accent-plum" />
+              <input type="checkbox" name="topic" value={value} className="accent-link" />
               {label}
             </label>
           ))}
@@ -169,13 +169,13 @@ export function DemoForm() {
           name="message"
           rows={4}
           placeholder="Season length, gates, or the system Ordino would sit beside."
-          className="min-h-28 rounded-xl border-white/15 bg-white/5 px-3 py-2 text-base text-foreground md:text-sm"
+          className="min-h-28 rounded-xl border-hairline bg-chip px-3 py-2 text-base text-foreground md:text-sm"
         />
       </div>
       <div className="flex flex-wrap items-center gap-3">
         <Button
           type="submit"
-          className="h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-[#f0a428]"
+          className="h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-amber-hover"
         >
           Email Ordino
         </Button>
@@ -184,7 +184,7 @@ export function DemoForm() {
         </p>
       </div>
       {note ? (
-        <div className="rounded-2xl border border-white/10 bg-white/5 p-4" role="status">
+        <div className="rounded-2xl border border-border bg-chip p-4" role="status">
           <p className="font-bold text-foreground">Your note is ready.</p>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
             Your email app should open with this addressed to {contactEmail}. If it

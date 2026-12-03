@@ -5,7 +5,7 @@ import { buttonVariants } from "@/components/ui/button";
 export default function NotFound() {
   return (
     <section className="mx-auto max-w-3xl px-5 py-24">
-      <p className="text-sm font-bold text-peach">404</p>
+      <p className="text-sm font-bold text-eyebrow">404</p>
       <h1 className="mt-3 text-4xl font-medium text-foreground">That page is not on the map.</h1>
       <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
         The address does not match a page on this site. The day, the commercial
@@ -16,7 +16,7 @@ export default function NotFound() {
           href="/"
           className={cn(
             buttonVariants({ size: "lg" }),
-            "h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-[#f0a428]",
+            "h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-amber-hover",
           )}
         >
           Back to Ordino
@@ -25,7 +25,7 @@ export default function NotFound() {
           href="/developer"
           className={cn(
             buttonVariants({ variant: "outline", size: "lg" }),
-            "h-11 rounded-full border-white/25 bg-transparent px-5 text-[15px] font-bold text-foreground hover:bg-white/10",
+            "h-11 rounded-full border-hairline bg-transparent px-5 text-[15px] font-bold text-foreground hover:bg-chip",
           )}
         >
           Developers
