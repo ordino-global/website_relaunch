@@ -14,7 +14,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { Logo } from "@/components/logo";
-import { nav } from "@/lib/site";
+import { chrome, nav } from "@/content/chrome";
 
 function current(pathname: string, href: string) {
   return href.startsWith("/") && !href.includes("#") && pathname.startsWith(href);
@@ -52,18 +52,18 @@ export function SiteHeader() {
         </nav>
         <div className="flex items-center gap-2">
           <Link href="/#demo" className={cn(demoClass, "hidden sm:inline-flex")}>
-            Book a demo
+            {chrome.bookDemo}
           </Link>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
-              aria-label="Open menu"
+              aria-label={chrome.openMenu}
               className="inline-flex size-11 items-center justify-center rounded-full border border-hairline bg-chip text-foreground lg:hidden"
             >
               <Menu className="size-5" />
             </SheetTrigger>
             <SheetContent side="right" className="border-border bg-card">
               <SheetHeader>
-                <SheetTitle className="font-sans text-lg font-bold">Ordino</SheetTitle>
+                <SheetTitle className="font-sans text-lg font-bold">{chrome.brand}</SheetTitle>
               </SheetHeader>
               <nav className="flex flex-col px-4" aria-label="Mobile">
                 {nav.map((item) => (
@@ -81,7 +81,7 @@ export function SiteHeader() {
                   onClick={() => setOpen(false)}
                   className={cn(demoClass, "mt-6")}
                 >
-                  Book a demo
+                  {chrome.bookDemo}
                 </Link>
               </nav>
             </SheetContent>

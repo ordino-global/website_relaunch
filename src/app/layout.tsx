@@ -3,22 +3,21 @@ import { FlavorSwitcher } from "@/components/flavor-switcher";
 import { FlavorSync } from "@/components/flavor-sync";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { chrome } from "@/content/chrome";
 import { DEFAULT_FLAVOR, FLAVOR_STORAGE_KEY } from "@/lib/flavor";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ordino.global"),
   title: {
-    default: "Ordino | Virtual queuing for theme parks and attractions",
-    template: "%s · Ordino",
+    default: chrome.metadata.title.default,
+    template: chrome.metadata.title.template,
   },
-  description:
-    "Ordino delivers virtual queuing and capacity management for theme parks, water parks, sports venues and cultural attractions. Complex made simple.",
+  description: chrome.metadata.description,
   openGraph: {
-    title: "Ordino | Virtual queuing for theme parks and attractions",
-    description:
-      "Virtual queuing and capacity management for attractions. Better flow, better engagement, better business.",
-    siteName: "Ordino",
+    title: chrome.metadata.openGraph.title,
+    description: chrome.metadata.openGraph.description,
+    siteName: chrome.metadata.openGraph.siteName,
     locale: "en_GB",
     type: "website",
   },
@@ -38,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           href="#content"
           className="absolute -top-16 left-4 z-50 rounded-full bg-amber px-4 py-2 font-bold text-ink focus:top-4"
         >
-          Skip to content
+          {chrome.skipToContent}
         </a>
         <SiteHeader />
         <main id="content" className="flex-1">

@@ -1,119 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Atom, DollarSign, Handshake } from "lucide-react";
 import { cn } from "cn";
 import { DeckBar } from "@/components/deck";
 import { DemoForm } from "@/components/demo-form";
 import { buttonVariants } from "@/components/ui/button";
+import { chrome } from "@/content/chrome";
+import { home } from "@/content/home";
 
-const beats = [
-  { time: "09:12", label: "Reserve" },
-  { time: "11:40", label: "Roam" },
-  { time: "14:10", label: "Return" },
-  { time: "Live", label: "Capacity" },
-];
-
-const day = [
-  {
-    n: "01",
-    when: "Before the line",
-    title: "Reserve",
-    body: "The guest chooses the experience and a return window. Parallel, premium or ADApt — the mode fits the person.",
-  },
-  {
-    n: "02",
-    when: "During the day",
-    title: "Roam",
-    body: "They leave the queue. Retail, food and the rest of the park get the time a physical line used to take.",
-  },
-  {
-    n: "03",
-    when: "Back at the ride",
-    title: "Return",
-    body: "They come back inside the window. The day-ticket promise stays intact, including for guests on ADApt.",
-  },
-  {
-    n: "04",
-    when: "In the operation",
-    title: "See it live",
-    body: "Capacity and the data feed update in real time, into the CRM, CDP or middleware you already use.",
-  },
-];
-
-const contrast = [
-  {
-    today: "The queue is the itinerary. The day happens around it.",
-    ordino: "A return window sets the ride. The rest of the day is theirs.",
-  },
-  {
-    today: "Premium revenue and the day-ticket promise pull in different directions.",
-    ordino: "Wait-time modelling holds premium revenue, NPS and the day ticket in one picture.",
-  },
-  {
-    today: "Accessibility is arranged beside the product.",
-    ordino: "ADApt is on the reservation, for the guest and the family with them.",
-  },
-  {
-    today: "A new queue product asks you to rebuild the guest journey.",
-    ordino: "Ordino sits beside ecommerce, the app, kiosks and park operations.",
-  },
-];
-
-const modes = [
-  {
-    n: "01",
-    name: "Parallel",
-    aside: "Wait out of line",
-    body: "Guests reserve a return window and leave the physical queue. The line stops being the plan for the day.",
-  },
-  {
-    n: "02",
-    name: "Premium",
-    aside: "Front of line",
-    body: "A flexible package model for premium access, modelled with the day-ticket value proposition rather than against it.",
-  },
-  {
-    n: "03",
-    name: "ADApt",
-    aside: "Equity by design",
-    body: "Disabled guests and the families with them get a day that was designed in. Equity travels with the party.",
-  },
-];
-
-const venues = [
-  {
-    name: "Theme parks",
-    summary: "Scalable options for every operator and every guest.",
-    points: ["API-first", "Parallel queuing", "Premium", "ADApt", "Real-time feed"],
-  },
-  {
-    name: "Water parks",
-    summary: "Short seasons and tight margins, with a light touch.",
-    points: ["Low-touch onboarding", "Wearable-first", "Kiosk", "Parallel", "Premium"],
-  },
-  {
-    name: "Sports and cultural",
-    summary: "From a single line to a complex venue.",
-    points: ["Self-service", "Free at point of use", "Premium", "Simple to complex"],
-  },
-];
-
-const pillars = [
-  {
-    index: "01",
-    title: "Knowledge",
-    body: "Founded by people with four decades in virtual queuing, around your business, your guests, and the pain that shows up across the industry.",
-  },
-  {
-    index: "02",
-    title: "Value",
-    body: "Incremental revenue, satisfaction and loyalty, plus the operational benefit of the tools. SaaS, with the features you use and without hidden extras.",
-  },
-  {
-    index: "03",
-    title: "Partnership",
-    body: "One speciality. An API-first fit inside the ecosystem you already run, and a real-time feed when the decision cannot wait.",
-  },
-];
+const aboutIcons = {
+  atom: Atom,
+  dollar: DollarSign,
+  handshake: Handshake,
+} as const;
 
 const amberLink = cn(
   buttonVariants({ size: "lg" }),
@@ -127,75 +26,54 @@ const photoLink = cn(
 export default function HomePage() {
   return (
     <>
-      <section className="relative min-h-[calc(100svh-4.75rem)] overflow-hidden bg-ink">
+      <section className="relative flex min-h-[calc(100svh-4.75rem)] flex-col overflow-hidden bg-ink">
         <Image
           src="/photos/guest-day.jpg"
-          alt="Guests on a theme park balcony watch a roller coaster, two of them holding up their phones."
+          alt={home.hero.imageAlt}
           fill
           priority
           sizes="100vw"
           className="object-cover object-[center_48%]"
         />
         <div aria-hidden className="hero-scrim absolute inset-0" />
-        <div className="relative mx-auto flex min-h-[calc(100svh-4.75rem)] max-w-6xl flex-col justify-end px-5 pt-16 pb-8 md:justify-center md:pb-16">
+        <div className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-5 py-10 md:py-12">
           <p className="text-sm font-bold tracking-[0.16em] text-eyebrow uppercase">
-            Ordino Park Platform
+            {home.hero.eyebrow}
           </p>
-          <h1 className="mt-4 max-w-3xl text-4xl leading-[1.02] font-normal text-white sm:text-6xl md:text-7xl">
-            We built virtual queuing.
-            <span className="mt-1 block">Now we have reimagined it.</span>
+          <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-white sm:text-5xl md:text-6xl">
+            {home.hero.title}
+            <span className="mt-1 block">{home.hero.titleLine2}</span>
           </h1>
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">
-            Guests leave the line and keep the day. Operators keep the revenue,
-            the promise of the ticket, and the stack they already run. Complex
-            made simple.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-5 max-w-2xl space-y-3 text-base leading-relaxed text-white/85 md:text-[1.05rem]">
+            {home.hero.body.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+          <div className="mt-7 flex flex-wrap gap-3">
             <Link href="#demo" className={amberLink}>
-              Book a demo
+              {chrome.bookDemo}
             </Link>
             <Link href="/pricing" className={photoLink}>
-              The commercial model
+              {home.hero.commercialCta}
             </Link>
           </div>
-          <ol className="mt-10 flex gap-2 overflow-x-auto pb-1 md:mt-14">
-            {beats.map((beat) => (
-              <li
-                key={beat.label}
-                className="shrink-0 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-sm text-white backdrop-blur-sm"
-              >
-                <span className="font-bold">{beat.time}</span>
-                <span className="mx-2 text-white/50">·</span>
-                {beat.label}
-              </li>
-            ))}
-          </ol>
         </div>
         <DeckBar />
       </section>
 
       <section id="day" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
-            <div className="max-w-xl">
-              <p className="text-sm font-bold text-eyebrow">The guest day</p>
-              <h2 className="mt-2 text-3xl font-normal text-foreground md:text-5xl">
-                One continuous day. The queue used to break it.
-              </h2>
-            </div>
-            <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
-              Better flow. Better engagement. Better business. Guests in charge of
-              their own itinerary.
-            </p>
-          </div>
-          <ol className="mt-10 grid gap-px overflow-hidden rounded-3xl border border-border bg-border md:grid-cols-4">
-            {day.map((step) => (
-              <li key={step.n} className="bg-card px-6 py-7">
+          <p className="text-sm font-bold text-eyebrow">{home.day.eyebrow}</p>
+          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
+            {home.day.title}
+          </h2>
+          <ol className="mt-10 grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-5">
+            {home.day.points.map((point) => (
+              <li key={point.n} className="bg-card px-5 py-7">
                 <p className="text-xs font-bold tracking-[0.14em] text-eyebrow uppercase">
-                  {step.n} — {step.when}
+                  {point.n}
                 </p>
-                <h3 className="mt-3 text-2xl font-normal text-foreground">{step.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{step.body}</p>
+                <p className="mt-3 text-sm leading-relaxed text-foreground">{point.body}</p>
               </li>
             ))}
           </ol>
@@ -205,16 +83,16 @@ export default function HomePage() {
       <section className="border-y border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
           <h2 className="max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
-            The same day, with the line taken out of the middle.
+            {home.contrast.title}
           </h2>
           <div className="mt-8 overflow-hidden rounded-3xl border border-border bg-card">
             <div className="grid grid-cols-2 border-b border-border text-sm font-bold">
-              <p className="px-5 py-4 text-muted-foreground md:px-7">Today</p>
+              <p className="px-5 py-4 text-muted-foreground md:px-7">{home.contrast.todayLabel}</p>
               <p className="border-l border-border px-5 py-4 text-eyebrow md:px-7">
-                With Ordino
+                {home.contrast.ordinoLabel}
               </p>
             </div>
-            {contrast.map((row) => (
+            {home.contrast.rows.map((row) => (
               <div
                 key={row.today}
                 className="grid grid-cols-1 border-b border-border last:border-b-0 md:grid-cols-2"
@@ -233,12 +111,12 @@ export default function HomePage() {
 
       <section id="modes" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-eyebrow">Modes</p>
+          <p className="text-sm font-bold text-eyebrow">{home.modes.eyebrow}</p>
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
-            One reservation. Three ways through the day.
+            {home.modes.title}
           </h2>
           <ol className="mt-10 divide-y divide-border border-y border-border">
-            {modes.map((mode) => (
+            {home.modes.items.map((mode) => (
               <li key={mode.name} className="grid gap-3 py-7 md:grid-cols-[8rem_14rem_1fr] md:items-baseline md:gap-8">
                 <span className="text-sm font-bold tracking-[0.14em] text-amber">{mode.n}</span>
                 <div>
@@ -254,17 +132,15 @@ export default function HomePage() {
 
       <section id="venues" className="scroll-mt-20 border-t border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-eyebrow">Venues</p>
+          <p className="text-sm font-bold text-eyebrow">{home.venues.eyebrow}</p>
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
-            Theme parks, water parks, sports and culture.
+            {home.venues.title}
           </h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
-            Ordino stays with virtual queuing, which is what keeps the ecosystem
-            simpler. Ecommerce, the mobile app and park operations connect out of
-            the box. Data streams into your CRM, CDP or middleware in real time.
+            {home.venues.body}
           </p>
           <ul className="mt-10 grid gap-4 md:grid-cols-3">
-            {venues.map((venue) => (
+            {home.venues.items.map((venue) => (
               <li key={venue.name} className="rounded-3xl border border-border bg-card p-6">
                 <h3 className="text-2xl font-normal text-foreground">{venue.name}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{venue.summary}</p>
@@ -286,19 +162,23 @@ export default function HomePage() {
 
       <section id="why" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-eyebrow">Why Ordino</p>
-          <h2 className="mt-2 max-w-xl text-3xl font-normal text-foreground md:text-5xl">
-            Four decades in the queue. One speciality.
+          <h2 className="max-w-xl text-3xl font-normal text-foreground md:text-5xl">
+            {home.about.title}
           </h2>
-          <ol className="mt-10 grid gap-8 md:grid-cols-3">
-            {pillars.map((pillar) => (
-              <li key={pillar.title}>
-                <p className="text-sm font-bold tracking-[0.14em] text-eyebrow">{pillar.index}</p>
-                <h3 className="mt-2 text-2xl font-normal text-foreground">{pillar.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{pillar.body}</p>
-              </li>
-            ))}
-          </ol>
+          <ul className="mt-10 grid gap-4 md:grid-cols-3">
+            {home.about.items.map((item) => {
+              const Icon = aboutIcons[item.icon];
+              return (
+                <li key={item.title} className="rounded-3xl border border-border bg-card p-6">
+                  <Icon aria-hidden className="size-8 text-amber" strokeWidth={1.75} />
+                  <h3 className="mt-4 text-2xl font-normal text-foreground">{item.title}</h3>
+                  <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-muted-foreground">
+                    {item.body}
+                  </p>
+                </li>
+              );
+            })}
+          </ul>
         </div>
       </section>
 
@@ -308,32 +188,30 @@ export default function HomePage() {
             href="/pricing"
             className="group rounded-[28px] border border-border bg-card p-7 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
           >
-            <p className="text-sm font-bold text-eyebrow">01 — Pricing</p>
+            <p className="text-sm font-bold text-eyebrow">{home.cards.pricing.eyebrow}</p>
             <h2 className="mt-3 text-3xl font-normal text-foreground">
-              No revenue share. No surprises.
+              {home.cards.pricing.title}
             </h2>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
-              A SaaS agreement sized to the venue. The features you switch on are
-              part of the model.
+              {home.cards.pricing.body}
             </p>
             <span className="mt-6 inline-block text-sm font-bold text-link group-hover:underline">
-              See how a proposal is built
+              {home.cards.pricing.cta}
             </span>
           </Link>
           <Link
             href="/developer"
             className="group rounded-[28px] border border-border bg-ink p-7 text-paper focus-visible:ring-3 focus-visible:ring-amber/70 focus-visible:outline-none"
           >
-            <p className="text-sm font-bold text-eyebrow">02 — Developers</p>
+            <p className="text-sm font-bold text-eyebrow">{home.cards.developer.eyebrow}</p>
             <h2 className="mt-3 text-3xl font-normal">
-              Beside the stack you already run.
+              {home.cards.developer.title}
             </h2>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-paper/80">
-              Ticketing, the app, kiosks, wearables, operations, CRM and CDP.
-              Ordino is the queue.
+              {home.cards.developer.body}
             </p>
             <span className="mt-6 inline-block text-sm font-bold text-amber group-hover:underline">
-              Read the integration model
+              {home.cards.developer.cta}
             </span>
           </Link>
         </div>
@@ -342,14 +220,12 @@ export default function HomePage() {
       <section id="demo" className="scroll-mt-20 border-t border-border">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[0.85fr_1.15fr] md:py-20">
           <div>
-            <p className="text-sm font-bold text-eyebrow">Get in touch</p>
+            <p className="text-sm font-bold text-eyebrow">{home.demo.eyebrow}</p>
             <h2 className="mt-2 text-4xl font-normal leading-tight text-foreground">
-              Ordino. Moving experiences.
+              {home.demo.title}
             </h2>
             <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
-              Tell us the venue and what you want from the day — premium revenue,
-              smoother flow, a fairer accessible experience, or a cleaner fit with
-              the stack. We reply from the same address.
+              {home.demo.body}
             </p>
           </div>
           <div className="rounded-[28px] border border-border bg-card p-5 sm:p-7">

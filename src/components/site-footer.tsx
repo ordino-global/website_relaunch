@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { DeckBar } from "@/components/deck";
 import { Logo } from "@/components/logo";
-import { company, contactEmail, nav } from "@/lib/site";
+import { chrome, nav } from "@/content/chrome";
+import { company, contactEmail } from "@/lib/site";
 
 export function SiteFooter() {
   return (
@@ -11,8 +12,7 @@ export function SiteFooter() {
         <div>
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            Virtual queuing for theme parks, water parks, sports venues and
-            cultural attractions. Complex made simple.
+            {chrome.footerBlurb}
           </p>
         </div>
         <nav aria-label="Footer" className="flex flex-col gap-2 text-sm font-semibold">
@@ -22,12 +22,14 @@ export function SiteFooter() {
             </Link>
           ))}
           <Link href="/privacy" className="text-foreground/80 hover:text-link">
-            Privacy
+            {chrome.privacyNav}
           </Link>
         </nav>
         <div className="text-sm leading-relaxed text-muted-foreground">
           <p className="font-bold text-foreground">{company.name}</p>
-          <p className="mt-1">Company No. {company.number}</p>
+          <p className="mt-1">
+            {chrome.companyNoPrefix} {company.number}
+          </p>
           <p className="mt-2">{company.address}</p>
           <a className="text-link hover:text-link-hover mt-3 inline-block font-bold" href={`mailto:${contactEmail}`}>
             {contactEmail}
