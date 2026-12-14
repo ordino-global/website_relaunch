@@ -106,9 +106,7 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* ── Ordino (current) ─────────────────────────────────────────── */
-:root,
-[data-flavor="ordino"] {
+:root {
   --font-sans: "Silka", ui-sans-serif, system-ui, sans-serif;
 
   --ink: #1c244b;
@@ -199,95 +197,6 @@
     #b2507b 68%,
     #e07e59 88%,
     #ec8a4e 100%
-  );
-}
-
-/* ── Flumina (enterprise refresh) ─────────────────────────────── */
-[data-flavor="flumina"] {
-  --ink: #08152f;
-  --amber: #c08a47;
-  --amber-hover: #d19a59;
-  --coral: #2f8a84;
-  --magenta: #2f8a84;
-  --plum: #17284a;
-  --plum-deep: #102042;
-  --plum-dark: #08152f;
-  --signal: #c08a47;
-  --peach: #2f8a84;
-  --paper: #f5f5f2;
-  --eyebrow: #c08a47;
-  --nav: #d7dce3;
-  --nav-hover: #f5f5f2;
-  --nav-active: #2f8a84;
-  --link: #2f8a84;
-  --link-hover: #49a6a0;
-  --header: #08152f;
-  --raised: #17284a;
-  --band: #0c1a38;
-  --chip: #17284a;
-  --hairline: #2b3a58;
-
-  --background: #08152f;
-  --foreground: #f5f5f2;
-  --card: #102042;
-  --card-foreground: #f5f5f2;
-  --popover: #17284a;
-  --popover-foreground: #f5f5f2;
-  --primary: #f5f5f2;
-  --primary-foreground: #08152f;
-  --secondary: #c08a47;
-  --secondary-foreground: #08152f;
-  --muted: #17284a;
-  --muted-foreground: #b5bec9;
-  --accent: #17284a;
-  --accent-foreground: #f5f5f2;
-  --destructive: #c45c4a;
-  --border: #2b3a58;
-  --input: #2b3a58;
-  --ring: #2f8a84;
-  --chart-1: #c08a47;
-  --chart-2: #2f8a84;
-  --chart-3: #b5bec9;
-  --chart-4: #17284a;
-  --chart-5: #08152f;
-  --sidebar: #102042;
-  --sidebar-foreground: #f5f5f2;
-  --sidebar-primary: #c08a47;
-  --sidebar-primary-foreground: #08152f;
-  --sidebar-accent: #17284a;
-  --sidebar-accent-foreground: #f5f5f2;
-  --sidebar-border: #2b3a58;
-  --sidebar-ring: #2f8a84;
-
-  --selection-bg: #c08a47;
-  --selection-fg: #08152f;
-  /* Keep photography bright — lighter scrim than Ordino navy wash */
-  --hero-scrim: linear-gradient(
-    100deg,
-    rgba(8, 21, 47, 0.72) 0%,
-    rgba(8, 21, 47, 0.48) 38%,
-    rgba(8, 21, 47, 0.12) 72%,
-    rgba(8, 21, 47, 0.22) 100%
-  );
-  --brand-gradient: linear-gradient(
-    118deg,
-    #c08a47 0%,
-    #2f8a84 48%,
-    #17284a 100%
-  );
-  --deck-globe: radial-gradient(
-    circle at center,
-    rgba(192, 138, 71, 0.1) 0%,
-    rgba(47, 138, 132, 0.07) 42%,
-    rgba(23, 40, 74, 0.05) 68%,
-    rgba(8, 21, 47, 0) 88%
-  );
-  --deck-bar: linear-gradient(
-    90deg,
-    #c08a47 0%,
-    #2f8a84 45%,
-    #17284a 78%,
-    #08152f 100%
   );
 }
 

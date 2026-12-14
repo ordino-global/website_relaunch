@@ -1,7 +1,7 @@
 export const nav = [
-  { href: "/#day", label: "Why Ordino" },
-  { href: "/#modes", label: "Modes" },
+  { href: "/#day", label: "Platform" },
   { href: "/#venues", label: "Venues" },
+  { href: "/#about", label: "About Ordino" },
   { href: "/pricing", label: "Pricing" },
   { href: "/developer", label: "Developers" },
 ] as const;

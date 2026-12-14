@@ -40,9 +40,9 @@ export default function HomePage() {
           <p className="text-sm font-bold tracking-[0.16em] text-eyebrow uppercase">
             {home.hero.eyebrow}
           </p>
-          <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-white sm:text-5xl md:text-6xl">
+          <h1 className="mt-3 max-w-5xl text-4xl leading-[1.05] font-normal text-white sm:text-5xl md:text-6xl">
             {home.hero.title}
-            <span className="mt-1 block">{home.hero.titleLine2}</span>
+            <span className="mt-1 block md:whitespace-nowrap">{home.hero.titleLine2}</span>
           </h1>
           <div className="mt-5 max-w-2xl space-y-3 text-base leading-relaxed text-white/85 md:text-[1.05rem]">
             {home.hero.body.map((paragraph) => (
@@ -80,36 +80,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="border-y border-border bg-band">
-        <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <h2 className="max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
-            {home.contrast.title}
-          </h2>
-          <div className="mt-8 overflow-hidden rounded-3xl border border-border bg-card">
-            <div className="grid grid-cols-2 border-b border-border text-sm font-bold">
-              <p className="px-5 py-4 text-muted-foreground md:px-7">{home.contrast.todayLabel}</p>
-              <p className="border-l border-border px-5 py-4 text-eyebrow md:px-7">
-                {home.contrast.ordinoLabel}
-              </p>
-            </div>
-            {home.contrast.rows.map((row) => (
-              <div
-                key={row.today}
-                className="grid grid-cols-1 border-b border-border last:border-b-0 md:grid-cols-2"
-              >
-                <p className="px-5 py-5 text-sm leading-relaxed text-muted-foreground md:px-7">
-                  {row.today}
-                </p>
-                <p className="border-t border-border px-5 py-5 text-sm leading-relaxed text-foreground md:border-t-0 md:border-l md:px-7">
-                  {row.ordino}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="modes" className="scroll-mt-20">
+      <section id="modes" className="scroll-mt-20 border-y border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
           <p className="text-sm font-bold text-eyebrow">{home.modes.eyebrow}</p>
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
@@ -130,7 +101,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="venues" className="scroll-mt-20 border-t border-border bg-band">
+      <section id="venues" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
           <p className="text-sm font-bold text-eyebrow">{home.venues.eyebrow}</p>
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
@@ -160,9 +131,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="why" className="scroll-mt-20">
+      <section id="about" className="scroll-mt-20 border-t border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <h2 className="max-w-xl text-3xl font-normal text-foreground md:text-5xl">
+          <p className="text-sm font-bold text-eyebrow">{home.about.eyebrow}</p>
+          <h2 className="mt-2 max-w-xl text-3xl font-normal text-foreground md:text-5xl">
             {home.about.title}
           </h2>
           <ul className="mt-10 grid gap-4 md:grid-cols-3">
@@ -182,7 +154,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="border-t border-border bg-band">
+      <section className="border-t border-border">
         <div className="mx-auto grid max-w-6xl gap-4 px-5 py-16 md:grid-cols-2">
           <Link
             href="/pricing"
@@ -217,7 +189,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="demo" className="scroll-mt-20 border-t border-border">
+      <section id="demo" className="scroll-mt-20 border-t border-border bg-band">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[0.85fr_1.15fr] md:py-20">
           <div>
             <p className="text-sm font-bold text-eyebrow">{home.demo.eyebrow}</p>

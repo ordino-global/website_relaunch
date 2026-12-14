@@ -19,7 +19,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       STATIC_EXPORT: "1"
-      NEXT_PUBLIC_FLAVOR_LOCK: ordino
       NEXT_TELEMETRY_DISABLED: "1"
     steps:
       - uses: actions/checkout@v4

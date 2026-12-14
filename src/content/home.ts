@@ -6,9 +6,8 @@ export const home = {
     title: "We built virtual queuing.",
     titleLine2: "Now we have reimagined it.",
     body: [
-      "We gathered our decades of technical know-how and went back to first principles.",
-      "We listened to the voices of guests and operators.",
-      "We built the Ordino platform with unique proprietary algorithms with integration and partnership as guiding principles, not inconvenient afterthoughts.",
+      "Nobody came to spend the day in line...",
+      "Game-changing virtual queuing from the people who built the industry standard, priced so you are never charged more for using it more.",
     ],
     commercialCta: "The commercial model",
   },
@@ -22,11 +21,11 @@ export const home = {
       },
       {
         n: "02",
-        body: "Take guests out of line to maximise per cap spend and fix operational challenges with Ordino’s virtual queue options",
+        body: "Balance premium revenue with NPS and day ticket value prop with Ordino’s unique wait time modelling"
       },
       {
         n: "03",
-        body: "Balance premium revenue with NPS and day ticket value prop with Ordino’s unique wait time modelling",
+        body: "Take guests out of line to maximise per cap spend and fix operational challenges with Ordino’s virtual queue options",
       },
       {
         n: "04",
@@ -38,32 +37,8 @@ export const home = {
       },
     ],
   },
-  contrast: {
-    title: "The same day, with the line taken out of the middle.",
-    todayLabel: "Today",
-    ordinoLabel: "With Ordino",
-    rows: [
-      {
-        today: "The queue is the itinerary. The day happens around it.",
-        ordino: "A return window sets the ride. The rest of the day is theirs.",
-      },
-      {
-        today: "Premium revenue and the day-ticket promise pull in different directions.",
-        ordino:
-          "Wait-time modelling holds premium revenue, NPS and the day ticket in one picture.",
-      },
-      {
-        today: "Accessibility is arranged beside the product.",
-        ordino: "ADApt is on the reservation, for the guest and the family with them.",
-      },
-      {
-        today: "A new queue product asks you to rebuild the guest journey.",
-        ordino: "Ordino sits beside ecommerce, the app, kiosks and park operations.",
-      },
-    ],
-  },
   modes: {
-    eyebrow: "Modes",
+    eyebrow: "Guest Experience",
     title: "One reservation. Three ways through the day.",
     items: [
       {
@@ -109,7 +84,8 @@ export const home = {
     ],
   },
   about: {
-    title: "About Ordino",
+    eyebrow: "About Ordino",
+    title: "What makes us tick",
     items: [
       {
         icon: "atom",
