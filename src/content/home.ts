@@ -69,16 +69,25 @@ export const home = {
       {
         name: "Theme parks",
         summary: "Scalable options for every operator and every guest.",
+        image: "/photos/venue-theme-parks.jpg",
+        imageAlt:
+          "An older couple laugh together on a theme park ride at dusk, with carnival lights behind them.",
         points: ["API-first", "Parallel queuing", "Premium", "ADApt", "Real-time feed"],
       },
       {
         name: "Water parks",
         summary: "Short seasons and tight margins, with a light touch.",
+        image: "/photos/venue-water-parks.jpg",
+        imageAlt:
+          "A guest rides a yellow inflatable tube down an open flume water slide among palm trees.",
         points: ["Low-touch onboarding", "Wearable-first", "Kiosk", "Parallel", "Premium"],
       },
       {
         name: "Sports and cultural",
         summary: "From a single line to a complex venue.",
+        image: "/photos/venue-sports-cultural.jpg",
+        imageAlt:
+          "Visitors fill a grand museum hall beneath a suspended whale skeleton and vaulted arches.",
         points: ["Self-service", "Free at point of use", "Premium", "Simple to complex"],
       },
     ],

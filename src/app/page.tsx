@@ -110,21 +110,37 @@ export default function HomePage() {
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
             {home.venues.body}
           </p>
-          <ul className="mt-10 grid gap-4 md:grid-cols-3">
+          <ul className="mt-10 grid items-stretch gap-4 md:grid-cols-3">
             {home.venues.items.map((venue) => (
-              <li key={venue.name} className="rounded-3xl border border-border bg-card p-6">
-                <h3 className="text-2xl font-normal text-foreground">{venue.name}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{venue.summary}</p>
-                <ul className="mt-4 flex flex-wrap gap-2">
-                  {venue.points.map((point) => (
-                    <li
-                      key={point}
-                      className="rounded-full bg-chip px-3 py-1 text-xs font-semibold text-foreground"
-                    >
-                      {point}
-                    </li>
-                  ))}
-                </ul>
+              <li
+                key={venue.name}
+                className="relative flex min-h-[28rem] flex-col overflow-hidden rounded-3xl border border-border p-6 md:min-h-[32rem]"
+              >
+                <Image
+                  src={venue.image}
+                  alt={venue.imageAlt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover"
+                />
+                <div
+                  aria-hidden
+                  className="absolute inset-0 bg-gradient-to-t from-ink/92 via-ink/72 to-ink/45"
+                />
+                <div className="relative z-10 flex flex-1 flex-col">
+                  <h3 className="text-2xl font-normal text-white">{venue.name}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-white/85">{venue.summary}</p>
+                  <ul className="mt-auto flex flex-wrap gap-2 pt-8">
+                    {venue.points.map((point) => (
+                      <li
+                        key={point}
+                        className="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm"
+                      >
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </li>
             ))}
           </ul>
@@ -137,14 +153,17 @@ export default function HomePage() {
           <h2 className="mt-2 max-w-xl text-3xl font-normal text-foreground md:text-5xl">
             {home.about.title}
           </h2>
-          <ul className="mt-10 grid gap-4 md:grid-cols-3">
+          <ul className="mt-10 grid items-stretch gap-4 md:grid-cols-3">
             {home.about.items.map((item) => {
               const Icon = aboutIcons[item.icon];
               return (
-                <li key={item.title} className="rounded-3xl border border-border bg-card p-6">
+                <li
+                  key={item.title}
+                  className="flex min-h-[28rem] flex-col rounded-3xl border border-border bg-card p-6 md:min-h-[32rem]"
+                >
                   <Icon aria-hidden className="size-8 text-amber" strokeWidth={1.75} />
                   <h3 className="mt-4 text-2xl font-normal text-foreground">{item.title}</h3>
-                  <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-2 flex-1 whitespace-pre-line text-sm leading-relaxed text-muted-foreground">
                     {item.body}
                   </p>
                 </li>

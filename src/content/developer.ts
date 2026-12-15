@@ -2,89 +2,61 @@ export const developer = {
   metadata: {
     title: "Developers",
     description:
-      "Ordino is API-first virtual queuing. It sits beside ticketing, the guest app, park operations, CRM, CDP and middleware.",
+      "Build with Ordino platform — OpenAPI-first APIs, clear guides, and a sandbox you can exercise before go-live.",
   },
   hero: {
     eyebrow: "Developers",
     title: "The queue, inside the stack you already run.",
     body: "Ordino is API-first middleware for virtual queuing. Ticketing, the app and park operations stay where they are. The guest journey stays in one place, across the systems your team already knows.",
   },
-  sits: {
-    title: "Where Ordino sits",
-    body: "Partnership is the architecture. The speciality stays narrow so the integration can stay clean.",
-    hubEyebrow: "Middleware",
-    hubTitle: "Ordino",
-    hubBody: "Reservations, capacity, the live feed",
-    neighbours: [
-      { name: "Ecommerce", detail: "Where the day is sold" },
-      { name: "Mobile app", detail: "Where the guest already is" },
-      { name: "Kiosk and wearable", detail: "For parks that do not live in an app" },
-      { name: "Park operations", detail: "Capacity, holds, the live floor" },
-      { name: "CRM and CDP", detail: "The guest record you already keep" },
-      { name: "Middleware", detail: "The bus between them" },
+  build: {
+    title: "Build with Ordino platform",
+    body: [
+      "OpenAPI-first APIs, clear guides, and a sandbox you can exercise before go-live.",
+      "Web tools that help you visualise and test API behavior to accelerate your development.",
     ],
   },
-  crosses: {
-    title: "What crosses the boundary",
-    items: [
+  architecture: {
+    title: "Architecture",
+    body: "The Ordino platform is built on modern AWS primitives for global reach, elastic scale, and true multi-tenant isolation — so each park’s data stays separated without the baggage of legacy, single-tenant queue platforms.",
+  },
+  integrate: {
+    title: "Integrate in days, not months",
+    body: "Ordino platform is designed around a small set of clear integration points. Each one is a focused API surface with documented flows — not a custom project for every park.",
+    points: [
       {
-        title: "Reservations",
-        body: "A guest reference, an experience, a mode, a party size and a return window. The guest keeps one identity. Ordino does not mint a second one.",
+        title: "Guest apps",
+        body: "Power your mobile web or native app: browse attractions, join virtual queues, manage reservations, and keep guests informed with live wait and status.",
       },
       {
-        title: "Capacity",
-        body: "What the attraction can take, and the wait-time model that has to stay honest against the day-ticket promise.",
+        title: "E-commerce & ticketing",
+        body: "Connect entitlements from your ticketing or online store so guests arrive with the right access — then let Ordino platform handle the park-day experience.",
       },
       {
-        title: "Modes",
-        body: "Parallel, premium and ADApt are values on the reservation. Accessibility travels with the party, including when the party needs to stay together.",
+        title: "Entitlements & access",
+        body: "Use the entitlement model (including the entitlement picker patterns in our docs) to decide who can queue, reserve, or enter — without inventing park-specific rules in every client.",
       },
       {
-        title: "The onward feed",
-        body: "State changes leave Ordino in real time for the CRM, CDP or middleware that has to act on them.",
+        title: "Park operations",
+        body: "Staff and ops tools call the same platform: configure queues, monitor load, and complete reservations at the attraction — web apps and handheld flows included.",
+      },
+      {
+        title: "Sensors & telemetry",
+        body: "Feed queue observations from sensors or ops devices so wait times stay accurate without manual updates alone.",
+      },
+      {
+        title: "Real-time data stream",
+        body: "We configure our data stream to target your endpoint in Mulesoft or other middleware/CRM/CDP so you can utilise our feeds for operational or marketing decision making.",
+      },
+      {
+        title: "Simulation and testing",
+        body: "We will build a simulation environment based on your park for guest behavioral simulation, e2e testing and load testing to assist you and your tech partners in validating the integration.",
+      },
+      {
+        title: "Development tools",
+        body: "We will share android and web apps during integration to aid your dev team in visualising API call in relation to guest and operations actions. Our Android Scanner app includes an SDK that you can use with your existing Android tools to accelerate integration.",
       },
     ],
   },
-  model: {
-    title: "The shape of the model",
-    body: "Illustrative only. The live contract, sandbox and credentials are issued when we onboard your stack. Nothing on this page is a production endpoint.",
-    badge: "Illustrative",
-    reservationCaption: "A reservation, as partners model it",
-    webhookCaption: "A state change on the feed",
-    reservation: `{
-  "guestRef": "guest_1842",
-  "experience": "rapids",
-  "mode": "parallel",
-  "party": 4,
-  "accessibility": {
-    "profile": "adapt",
-    "partyTogether": true
-  },
-  "returnWindow": {
-    "from": "14:10",
-    "to": "14:25"
-  }
-}`,
-    webhook: `{
-  "type": "reservation.return_window_open",
-  "reservationId": "res_91f",
-  "experience": "rapids",
-  "at": "2026-07-18T14:10:00+01:00"
-}`,
-    notes: [
-      {
-        title: "Retries are safe.",
-        body: "A repeated write must not create a second reservation for the same guest and window.",
-      },
-      {
-        title: "The feed is live.",
-        body: "Return windows and capacity changes are for the moment they happen, not a nightly file.",
-      },
-      {
-        title: "Access is a field.",
-        body: "ADApt is on the reservation, so an accessible party is not a parallel process in another tool.",
-      },
-    ],
-    cta: "Talk to us about your stack",
-  },
+  cta: "Talk to us about your stack",
 } as const;
