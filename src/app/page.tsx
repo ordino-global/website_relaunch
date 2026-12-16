@@ -40,7 +40,7 @@ export default function HomePage() {
           <p className="text-sm font-bold tracking-[0.16em] text-eyebrow uppercase">
             {home.hero.eyebrow}
           </p>
-          <h1 className="mt-3 max-w-5xl text-4xl leading-[1.05] font-normal text-white sm:text-5xl md:text-6xl">
+          <h1 className="mt-3 max-w-5xl text-4xl leading-[1.05] font-bold text-white sm:text-5xl md:text-6xl">
             {home.hero.title}
             <span className="mt-1 block md:whitespace-nowrap">{home.hero.titleLine2}</span>
           </h1>
@@ -86,55 +86,66 @@ export default function HomePage() {
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             {home.modes.title}
           </h2>
-          <ol className="mt-10 divide-y divide-border border-y border-border">
-            {home.modes.items.map((mode) => (
-              <li key={mode.name} className="grid gap-3 py-7 md:grid-cols-[8rem_14rem_1fr] md:items-baseline md:gap-8">
-                <span className="text-sm font-bold tracking-[0.14em] text-amber">{mode.n}</span>
-                <div>
-                  <h3 className="text-2xl font-normal text-foreground">{mode.name}</h3>
+          <div className="mt-10 grid items-stretch gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,22rem)] lg:gap-12">
+            <ol className="divide-y divide-border border-y border-border">
+              {home.modes.items.map((mode) => (
+                <li key={mode.name} className="py-8">
+                  <p className="text-sm font-bold tracking-[0.14em] text-amber">{mode.n}</p>
+                  <h3 className="mt-2 text-2xl font-normal text-foreground">{mode.name}</h3>
                   <p className="text-sm font-semibold text-muted-foreground">{mode.aside}</p>
-                </div>
-                <p className="max-w-xl text-sm leading-relaxed text-muted-foreground">{mode.body}</p>
-              </li>
-            ))}
-          </ol>
+                  <p className="mt-3 max-w-[36rem] text-sm leading-relaxed text-muted-foreground">
+                    {mode.body}
+                  </p>
+                </li>
+              ))}
+            </ol>
+            <figure className="relative min-h-[22rem] overflow-hidden rounded-r-3xl lg:min-h-full">
+              <Image
+                src={home.modes.image}
+                alt={home.modes.imageAlt}
+                fill
+                sizes="(max-width: 1024px) 100vw, 22rem"
+                className="object-cover object-[center_42%] [mask-image:linear-gradient(to_right,transparent_0%,black_42%)] [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_42%)]"
+              />
+            </figure>
+          </div>
         </div>
       </section>
 
-      <section id="venues" className="scroll-mt-20">
+      <section id="venues" className="surface-light scroll-mt-20 border-y border-ink/10">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-eyebrow">{home.venues.eyebrow}</p>
-          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
+          <p className="text-sm font-bold text-amber">{home.venues.eyebrow}</p>
+          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-ink md:text-5xl">
             {home.venues.title}
           </h2>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink/75">
             {home.venues.body}
           </p>
           <ul className="mt-10 grid items-stretch gap-4 md:grid-cols-3">
             {home.venues.items.map((venue) => (
               <li
                 key={venue.name}
-                className="relative flex min-h-[28rem] flex-col overflow-hidden rounded-3xl border border-border p-6 md:min-h-[32rem]"
+                className="relative flex min-h-[28rem] flex-col overflow-hidden rounded-3xl border border-ink/12 p-6 md:min-h-[32rem]"
               >
                 <Image
                   src={venue.image}
                   alt={venue.imageAlt}
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover"
+                  className="object-cover brightness-[1.08]"
                 />
                 <div
                   aria-hidden
-                  className="absolute inset-0 bg-gradient-to-t from-ink/92 via-ink/72 to-ink/45"
+                  className="absolute inset-0 bg-gradient-to-t from-paper/78 via-ink/12 to-ink/62"
                 />
                 <div className="relative z-10 flex flex-1 flex-col">
                   <h3 className="text-2xl font-normal text-white">{venue.name}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-white/85">{venue.summary}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-white/90">{venue.summary}</p>
                   <ul className="mt-auto flex flex-wrap gap-2 pt-8">
                     {venue.points.map((point) => (
                       <li
                         key={point}
-                        className="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm"
+                        className="rounded-full bg-paper/90 px-3 py-1 text-xs font-semibold text-ink shadow-sm backdrop-blur-sm"
                       >
                         {point}
                       </li>
@@ -144,6 +155,27 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section id="pricing" className="scroll-mt-20 border-t border-border">
+        <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
+          <p className="text-sm font-bold text-eyebrow">{home.cards.pricing.eyebrow}</p>
+          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
+            {home.cards.pricing.title}
+          </h2>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
+            {home.cards.pricing.body}
+          </p>
+          <Link
+            href="/pricing"
+            className={cn(
+              buttonVariants({ size: "lg" }),
+              "mt-8 inline-flex h-11 rounded-full bg-amber px-5 text-[15px] font-bold text-ink hover:bg-amber-hover",
+            )}
+          >
+            {home.cards.pricing.cta}
+          </Link>
         </div>
       </section>
 
@@ -162,8 +194,8 @@ export default function HomePage() {
                   className="flex min-h-[28rem] flex-col rounded-3xl border border-border bg-card p-6 md:min-h-[32rem]"
                 >
                   <Icon aria-hidden className="size-8 text-amber" strokeWidth={1.75} />
-                  <h3 className="mt-4 text-2xl font-normal text-foreground">{item.title}</h3>
-                  <p className="mt-2 flex-1 whitespace-pre-line text-sm leading-relaxed text-muted-foreground">
+                  <h3 className="mt-4 text-2xl font-normal text-pretty text-foreground">{item.title}</h3>
+                  <p className="mt-2 flex-1 text-pretty hyphens-auto whitespace-pre-line text-sm leading-relaxed text-muted-foreground">
                     {item.body}
                   </p>
                 </li>
@@ -173,43 +205,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="border-t border-border">
-        <div className="mx-auto grid max-w-6xl gap-4 px-5 py-16 md:grid-cols-2">
-          <Link
-            href="/pricing"
-            className="group rounded-[28px] border border-border bg-card p-7 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
-          >
-            <p className="text-sm font-bold text-eyebrow">{home.cards.pricing.eyebrow}</p>
-            <h2 className="mt-3 text-3xl font-normal text-foreground">
-              {home.cards.pricing.title}
-            </h2>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
-              {home.cards.pricing.body}
-            </p>
-            <span className="mt-6 inline-block text-sm font-bold text-link group-hover:underline">
-              {home.cards.pricing.cta}
-            </span>
-          </Link>
-          <Link
-            href="/developer"
-            className="group rounded-[28px] border border-border bg-ink p-7 text-paper focus-visible:ring-3 focus-visible:ring-amber/70 focus-visible:outline-none"
-          >
-            <p className="text-sm font-bold text-eyebrow">{home.cards.developer.eyebrow}</p>
-            <h2 className="mt-3 text-3xl font-normal">
-              {home.cards.developer.title}
-            </h2>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-paper/80">
-              {home.cards.developer.body}
-            </p>
-            <span className="mt-6 inline-block text-sm font-bold text-amber group-hover:underline">
-              {home.cards.developer.cta}
-            </span>
-          </Link>
-        </div>
-      </section>
-
-      <section id="demo" className="scroll-mt-20 border-t border-border bg-band">
-        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[0.85fr_1.15fr] md:py-20">
+      <section id="demo" className="scroll-mt-20 border-t border-border">
+        <div className="mx-auto grid max-w-6xl gap-8 px-5 py-16 md:grid-cols-[minmax(0,0.62fr)_minmax(0,1.38fr)] md:py-20">
           <div>
             <p className="text-sm font-bold text-eyebrow">{home.demo.eyebrow}</p>
             <h2 className="mt-2 text-4xl font-normal leading-tight text-foreground">

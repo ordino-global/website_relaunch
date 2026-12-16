@@ -148,7 +148,7 @@ export function DemoForm() {
       </div>
       <fieldset className="grid gap-2">
         <legend className="text-sm font-medium">{demoForm.labels.topics}</legend>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-2 md:flex-nowrap">
           {topics.map(([value, label]) => (
             <label
               key={value}

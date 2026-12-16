@@ -8,7 +8,7 @@ export const nav = [
 
 export const chrome = {
   brand: "Ordino",
-  bookDemo: "Book a demo",
+  bookDemo: "See a live demo",
   openMenu: "Open menu",
   skipToContent: "Skip to content",
   privacyNav: "Privacy",

@@ -39,7 +39,10 @@ export const home = {
   },
   modes: {
     eyebrow: "Guest Experience",
-    title: "One reservation. Three ways through the day.",
+    title: ["One day, three experiences."],
+    image: "/photos/guest-experience.jpg",
+    imageAlt:
+      "A hand holds a phone up to photograph a Ferris wheel at sunset.",
     items: [
       {
         n: "01",
@@ -62,10 +65,11 @@ export const home = {
     ],
   },
   venues: {
-    eyebrow: "Venues",
-    title: "Theme parks, water parks, sports and culture.",
-    body: "Ordino stays with virtual queuing, which is what keeps the ecosystem simpler. Ecommerce, the mobile app and park operations connect out of the box. Data streams into your CRM, CDP or middleware in real time.",
-    items: [
+    eyebrow: "Who we work with",
+    title: "Theme parks, water parks and cultural attractions",
+    body: "Ordino stays laser-focussed on virtual queuing, and works side-by-side with your existing tech providers. Your Ecommerce, mobile app and operations tooling connect out of the box. Data streams into your CRM, CDP or middleware in real time.",
+    body: "Your guests get the experience they expect, and get the time back to explore, spend and make memories.",
+    items:[
       {
         name: "Theme parks",
         summary: "Scalable options for every operator and every guest.",
@@ -83,7 +87,7 @@ export const home = {
         points: ["Low-touch onboarding", "Wearable-first", "Kiosk", "Parallel", "Premium"],
       },
       {
-        name: "Sports and cultural",
+        name: "Cultural attractions",
         summary: "From a single line to a complex venue.",
         image: "/photos/venue-sports-cultural.jpg",
         imageAlt:
@@ -115,16 +119,10 @@ export const home = {
   },
   cards: {
     pricing: {
-      eyebrow: "01 — Pricing",
+      eyebrow: "Pricing",
       title: "No revenue share. No surprises.",
       body: "A SaaS agreement sized to the venue. The features you switch on are part of the model.",
       cta: "See how a proposal is built",
-    },
-    developer: {
-      eyebrow: "02 — Developers",
-      title: "Beside the stack you already run.",
-      body: "Ticketing, the app, kiosks, wearables, operations, CRM and CDP. Ordino is the queue.",
-      cta: "Read the integration model",
     },
   },
   demo: {
