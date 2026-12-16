@@ -118,9 +118,11 @@ export default function HomePage() {
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-ink md:text-5xl">
             {home.venues.title}
           </h2>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink/75">
-            {home.venues.body}
-          </p>
+          <div className="mt-4 max-w-2xl space-y-3 text-base leading-relaxed text-ink/75">
+            {home.venues.body.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
           <ul className="mt-10 grid items-stretch gap-4 md:grid-cols-3">
             {home.venues.items.map((venue) => (
               <li

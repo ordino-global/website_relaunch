@@ -39,7 +39,7 @@ export const home = {
   },
   modes: {
     eyebrow: "Guest Experience",
-    title: ["One day, three experiences."],
+    title: ["One day, three experiences"],
     image: "/photos/guest-experience.jpg",
     imageAlt:
       "A hand holds a phone up to photograph a Ferris wheel at sunset.",
@@ -48,27 +48,29 @@ export const home = {
         n: "01",
         name: "Parallel",
         aside: "Wait out of line",
-        body: "Guests reserve a return window and leave the physical queue. The line stops being the plan for the day.",
+        body: "Guests reserve and wait while they explore the park. Maybe wait physically for another ride, take in a show, shop and eat or just hang out.",
       },
       {
         n: "02",
         name: "Premium",
         aside: "Front of line",
-        body: "A flexible package model for premium access, modelled with the day-ticket value proposition rather than against it.",
+        body: "A flexible package model for premium access enables us to create experiences that your guests will value, from single access, though bundles to all-you-can-ride passes.  Tailored offerings to match your guest demographics and behaviors. ",
       },
       {
         n: "03",
         name: "ADApt",
         aside: "Equity by design",
-        body: "Disabled guests and the families with them get a day that was designed in. Equity travels with the party.",
+        body: "Disabled guests and their carers get a da that was designed for them through our parnerships with industry leading accesibility credentialling and advisory goups.  More equity and more fun, leaving your team to help those that need it most.",
       },
     ],
   },
   venues: {
     eyebrow: "Who we work with",
     title: "Theme parks, water parks and cultural attractions",
-    body: "Ordino stays laser-focussed on virtual queuing, and works side-by-side with your existing tech providers. Your Ecommerce, mobile app and operations tooling connect out of the box. Data streams into your CRM, CDP or middleware in real time.",
-    body: "Your guests get the experience they expect, and get the time back to explore, spend and make memories.",
+    body: [
+      "Ordino stays laser-focussed on virtual queuing, and works side-by-side with your existing tech providers. Your Ecommerce, mobile app and operations tooling connect out of the box. Data streams into your CRM, CDP or middleware in real time.",
+      "Your guests get the experience they expect, and get the time back to explore, spend and make memories.",
+    ],
     items:[
       {
         name: "Theme parks",
