@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { cn } from "cn";
 import {
@@ -7,7 +8,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { DeckBar, DeckGlobe } from "@/components/deck";
+import { DeckGlobe } from "@/components/deck";
 import { buttonVariants } from "@/components/ui/button";
 import { pricing } from "@/content/pricing";
 
@@ -31,32 +32,15 @@ export default function PricingPage() {
             {pricing.hero.body}
           </p>
         </div>
-        <DeckBar />
-      </section>
-
-      <section className="mx-auto max-w-6xl px-5 py-14">
-        <h2 className="text-2xl font-medium text-foreground">{pricing.shapes.title}</h2>
-        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-          {pricing.shapes.body}
-        </p>
-        <ul className="mt-6 grid gap-4 lg:grid-cols-3">
-          {pricing.shapes.items.map((shape) => (
-            <li key={shape.name} className="overflow-hidden rounded-3xl border border-border bg-card">
-              <div className={cn("h-2", shape.accent)} />
-              <div className="p-6">
-                <p className="text-sm font-bold text-eyebrow">{shape.fit}</p>
-                <h3 className="mt-1 text-2xl font-bold text-foreground">{shape.name}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{shape.body}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
       </section>
 
       <section className="border-y border-border bg-band">
-        <div className="mx-auto max-w-6xl px-5 py-14">
-          <h2 className="text-2xl font-medium text-foreground">{pricing.table.title}</h2>
-          <div className="mt-6 overflow-x-auto rounded-2xl border border-border bg-card">
+        <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
+          <p className="text-sm font-bold text-eyebrow">{pricing.table.eyebrow}</p>
+          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
+            {pricing.table.title}
+          </h2>
+          <div className="mt-10 overflow-x-auto rounded-2xl border border-border bg-card">
             <table className="w-full min-w-[640px] border-separate border-spacing-0 text-left text-sm">
               <thead>
                 <tr className="text-eyebrow">
@@ -96,24 +80,49 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-14">
-        <h2 className="text-2xl font-medium text-foreground">{pricing.steps.title}</h2>
-        <ol className="mt-6 grid gap-4 md:grid-cols-2">
-          {pricing.steps.items.map((step) => (
-            <li key={step.n} className="rounded-3xl border border-border bg-card p-6">
-              <span className="text-sm font-black text-amber">{step.n}</span>
-              <h3 className="mt-2 text-xl font-bold text-foreground">{step.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{step.body}</p>
-            </li>
-          ))}
-        </ol>
+      <section className="border-y border-border">
+        <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
+          <p className="text-sm font-bold text-eyebrow">{pricing.shapes.eyebrow}</p>
+          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
+            {pricing.shapes.title}
+          </h2>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
+            {pricing.shapes.body}
+          </p>
+          <div className="mt-10 grid items-stretch gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,22rem)] lg:gap-12">
+            <ol className="divide-y divide-border border-y border-border">
+              {pricing.shapes.items.map((shape) => (
+                <li key={shape.name} className="py-8">
+                  <p className="text-sm font-bold tracking-[0.14em] text-amber">{shape.n}</p>
+                  <h3 className="mt-2 text-2xl font-normal text-foreground">{shape.name}</h3>
+                  <p className="text-sm font-semibold text-muted-foreground">{shape.aside}</p>
+                  <p className="mt-3 max-w-[36rem] text-sm leading-relaxed text-muted-foreground">
+                    {shape.body}
+                  </p>
+                </li>
+              ))}
+            </ol>
+            <figure className="relative min-h-[22rem] overflow-hidden rounded-r-3xl lg:min-h-full">
+              <Image
+                src={pricing.shapes.image}
+                alt={pricing.shapes.imageAlt}
+                fill
+                sizes="(max-width: 1024px) 100vw, 22rem"
+                className="object-cover object-[center_42%] [mask-image:linear-gradient(to_right,transparent_0%,black_42%)] [-webkit-mask-image:linear-gradient(to_right,transparent_0%,black_42%)]"
+              />
+            </figure>
+          </div>
+        </div>
       </section>
 
-      <section className="border-t border-border">
-        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[0.8fr_1.2fr]">
+      <section className="border-t border-border bg-band">
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[0.8fr_1.2fr] md:py-20">
           <div>
-            <h2 className="text-2xl font-medium text-foreground">{pricing.faq.title}</h2>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+            <p className="text-sm font-bold text-eyebrow">{pricing.faq.eyebrow}</p>
+            <h2 className="mt-2 text-3xl font-normal text-foreground md:text-5xl">
+              {pricing.faq.title}
+            </h2>
+            <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
               {pricing.faq.body}
             </p>
             <Link
