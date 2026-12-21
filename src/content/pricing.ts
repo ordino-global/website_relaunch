@@ -6,7 +6,8 @@ export const pricing = {
   },
   hero: {
     eyebrow: "Pricing",
-    title: "No revenue share. No surprises.",
+    title: "No revenue share.",
+    titleLine2: "No surprises.",
     body: "A modern SaaS agreement. You pay for the platform, you keep the guest spend, and the features you switch on are part of the model.",
   },
   shapes: {

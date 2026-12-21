@@ -165,6 +165,7 @@ export default function HomePage() {
           <p className="text-sm font-bold text-eyebrow">{home.cards.pricing.eyebrow}</p>
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             {home.cards.pricing.title}
+            <span className="mt-1 block">{home.cards.pricing.titleLine2}</span>
           </h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
             {home.cards.pricing.body}
@@ -214,7 +215,7 @@ export default function HomePage() {
             <h2 className="mt-2 text-4xl font-normal leading-tight text-foreground">
               {home.demo.title}
             </h2>
-            <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
+            <p className="mt-4 max-w-md whitespace-pre-line text-base leading-relaxed text-muted-foreground">
               {home.demo.body}
             </p>
           </div>

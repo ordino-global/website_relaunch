@@ -38,7 +38,7 @@ export const home = {
     ],
   },
   modes: {
-    eyebrow: "Guest Experience",
+    eyebrow: "Guest experience",
     title: ["One day, three experiences"],
     image: "/photos/guest-experience.jpg",
     imageAlt:
@@ -60,7 +60,7 @@ export const home = {
         n: "03",
         name: "ADApt",
         aside: "Equity by design",
-        body: "Disabled guests and their carers get a da that was designed for them through our parnerships with industry leading accesibility credentialling and advisory goups.  More equity and more fun, leaving your team to help those that need it most.",
+        body: "Disabled guests and their carers get a day that was designed for them through our parnerships with industry leading accesibility credentialling and advisory goups.  More equity and more fun, leaving your team to help those that need it most.",
       },
     ],
   },
@@ -68,7 +68,6 @@ export const home = {
     eyebrow: "Who we work with",
     title: "Theme parks, water parks and cultural attractions",
     body: [
-      "Ordino stays laser-focussed on virtual queuing, and works side-by-side with your existing tech providers. Your Ecommerce, mobile app and operations tooling connect out of the box. Data streams into your CRM, CDP or middleware in real time.",
       "Your guests get the experience they expect, and get the time back to explore, spend and make memories.",
     ],
     items:[
@@ -90,7 +89,7 @@ export const home = {
       },
       {
         name: "Cultural attractions",
-        summary: "From a single line to a complex venue.",
+        summary: "From venues with a single line to complex capacity management solutions.",
         image: "/photos/venue-sports-cultural.jpg",
         imageAlt:
           "Visitors fill a grand museum hall beneath a suspended whale skeleton and vaulted arches.",
@@ -122,14 +121,15 @@ export const home = {
   cards: {
     pricing: {
       eyebrow: "Pricing",
-      title: "No revenue share. No surprises.",
-      body: "A SaaS agreement sized to the venue. The features you switch on are part of the model.",
+      title: "No revenue share",
+      titleLine2: "No surprises",
+      body: "Ordino works best when you use everything in the toolkit so we don't charge feature by feature. Our modern SaaS agreement is built to scale with your venue. You know the costs up front and we don't charge you more for succeeding.",
       cta: "See how a proposal is built",
     },
   },
   demo: {
     eyebrow: "Get in touch",
-    title: "Ordino. Moving experiences.",
-    body: "Tell us the venue and what you want from the day — premium revenue, smoother flow, a fairer accessible experience, or a cleaner fit with the stack. We reply from the same address.",
+    title: "Let's talk",
+    body: "Let's talk about your venue and what you want from the day - more accurate wait time modelling, premium revenue, smoother operations, equitable accessibility.\n\nWe reply from the same address.",
   },
 } as const;

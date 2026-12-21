@@ -25,6 +25,7 @@ export default function PricingPage() {
           <p className="text-sm font-bold tracking-wide text-eyebrow">{pricing.hero.eyebrow}</p>
           <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-foreground md:text-6xl">
             {pricing.hero.title}
+            <span className="mt-1 block">{pricing.hero.titleLine2}</span>
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
             {pricing.hero.body}
