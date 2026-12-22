@@ -42,7 +42,6 @@ export default function HomePage() {
           </p>
           <h1 className="mt-3 max-w-5xl whitespace-pre-line text-4xl leading-[1.05] font-bold text-white sm:text-5xl md:text-6xl">
             {home.hero.title}
-            <span className="mt-1 block md:whitespace-nowrap">{home.hero.titleLine2}</span>
           </h1>
           <div className="mt-5 max-w-2xl space-y-3 text-base leading-relaxed text-white/85 md:text-[1.05rem]">
             {home.hero.body.map((paragraph) => (
