@@ -57,7 +57,7 @@ export const pricing = {
       },
       {
         header: "Custom projects",
-        body: "During our partnership you will benefit from roadmap releases like any other SAAS product, and we would love to work with your ideas on delivery.\n\nIf you would like to partner on wider guest experience ideas, gamification, reccomendations, or novel UX project, let's talk.",
+        body: "During our partnership you will benefit from roadmap releases like any other SAAS product, and we would love to include your ideas in our schedule.\n\nIf you would like to partner on wider guest experience ideas, gamification, recommendations, or novel UX project, let's talk.",
       },
     ],
   },
