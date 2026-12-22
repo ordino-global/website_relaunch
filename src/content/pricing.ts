@@ -45,19 +45,19 @@ export const pricing = {
     items: [
       {
         header: "Widening access",
-      body: "Our vision is to be able to provide virtual queueing to literally every venue and attraction; our tech is designed specifically to do this and it works best when we manage all capacity for every guest persona in your venue.",
+      body: "Our vision is to be able to provide virtual queueing to literally every venue and attraction; our tech is designed specifically to do this and it works best when we manage all capacity for every guest persona in your venue.\n\nLets build a setup that reflects your values and your guests. ",
       },
       {
         header: "Scalability",
-        body: "Ordino is built on the most modern and scalable AWS stack which enables us to scale pricing to suit any venue size.",
+        body: "Ordino is built on the most modern and scalable AWS stack which enables us to scale pricing to suit any venue size.\n\nFrom a small scale pilot to an enterprise deal, commercials will scale and reflect the journey together.",
       },
       {
         header: "Partnership",
-        body: "We are laser-focussed on queueing and Ordino is built to be plug-and-play with your existing systems so we don't duplicate what you have. Working with your existing team and vendors is all included.",
+        body: "We are laser-focussed on queueing and Ordino is built to be plug-and-play with your existing systems so we don't duplicate what you have.\n\nWorking with your existing team and vendors is all included.",
       },
       {
         header: "Custom projects",
-        body: "During our partnership you will benefit from roadmap releases like any other SAAS product and we would love to work with you on ideas for delivery.  If you would like to talk about wider guest experience ideas, gamification, reccomendations, novel UX project, let's talk.",
+        body: "During our partnership you will benefit from roadmap releases like any other SAAS product and we would love to work with you on ideas for delivery.\n\nIf you would like to partner on wider guest experience ideas, gamification, reccomendations, novel UX project, let's talk.",
       },
     ],
   },

@@ -26,11 +26,11 @@ export function SiteFooter() {
           </Link>
         </nav>
         <div className="text-sm leading-relaxed text-muted-foreground">
-          <p className="font-bold text-foreground">{company.name}</p>
+          <p className="whitespace-pre-line font-bold text-foreground">{company.name}</p>
           <p className="mt-1">
             {chrome.companyNoPrefix} {company.number}
           </p>
-          <p className="mt-2">{company.address}</p>
+          <p className="mt-2 whitespace-pre-line">{company.address}</p>
           <a className="text-link hover:text-link-hover mt-3 inline-block font-bold" href={`mailto:${contactEmail}`}>
             {contactEmail}
           </a>

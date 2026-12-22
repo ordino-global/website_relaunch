@@ -23,12 +23,12 @@ export default function PricingPage() {
       <section className="relative overflow-hidden">
         <DeckGlobe size="sm" />
         <div className="relative mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold tracking-wide text-eyebrow">{pricing.hero.eyebrow}</p>
-          <h1 className="mt-3 max-w-3xl text-4xl leading-[1.05] font-normal text-foreground md:text-6xl">
+          <p className="whitespace-pre-line text-sm font-bold tracking-wide text-eyebrow">{pricing.hero.eyebrow}</p>
+          <h1 className="mt-3 max-w-3xl whitespace-pre-line text-4xl leading-[1.05] font-normal text-foreground md:text-6xl">
             {pricing.hero.title}
-            <span className="mt-1 block">{pricing.hero.titleLine2}</span>
+            <span className="mt-1 block whitespace-pre-line">{pricing.hero.titleLine2}</span>
           </h1>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+          <p className="mt-5 max-w-2xl whitespace-pre-line text-lg leading-relaxed text-muted-foreground">
             {pricing.hero.body}
           </p>
         </div>
@@ -36,8 +36,8 @@ export default function PricingPage() {
 
       <section className="border-y border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-eyebrow">{pricing.shapes.eyebrow}</p>
-          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
+          <p className="whitespace-pre-line text-sm font-bold text-eyebrow">{pricing.shapes.eyebrow}</p>
+          <h2 className="mt-2 max-w-2xl whitespace-pre-line text-3xl font-normal text-foreground md:text-5xl">
             {pricing.shapes.title}
           </h2>
           <p className="mt-4 max-w-2xl whitespace-pre-line text-base leading-relaxed text-muted-foreground">
@@ -48,9 +48,9 @@ export default function PricingPage() {
               {pricing.shapes.items.map((shape) => (
                 <li key={shape.name} className="py-8">
                   <p className="text-sm font-bold tracking-[0.14em] text-amber">{shape.n}</p>
-                  <h3 className="mt-2 text-2xl font-normal text-foreground">{shape.name}</h3>
-                  <p className="text-sm font-semibold text-muted-foreground">{shape.aside}</p>
-                  <p className="mt-3 max-w-[36rem] text-sm leading-relaxed text-muted-foreground">
+                  <h3 className="mt-2 whitespace-pre-line text-2xl font-normal text-foreground">{shape.name}</h3>
+                  <p className="whitespace-pre-line text-sm font-semibold text-muted-foreground">{shape.aside}</p>
+                  <p className="mt-3 max-w-[36rem] whitespace-pre-line text-sm leading-relaxed text-muted-foreground">
                     {shape.body}
                   </p>
                 </li>
@@ -71,20 +71,20 @@ export default function PricingPage() {
 
       <section className="border-y border-border">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-eyebrow">{pricing.table.eyebrow}</p>
-          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
+          <p className="whitespace-pre-line text-sm font-bold text-eyebrow">{pricing.table.eyebrow}</p>
+          <h2 className="mt-2 max-w-2xl whitespace-pre-line text-3xl font-normal text-foreground md:text-5xl">
             {pricing.table.title}
           </h2>
           {pricing.table.body ? (
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
+            <p className="mt-4 max-w-2xl whitespace-pre-line text-base leading-relaxed text-muted-foreground">
               {pricing.table.body}
             </p>
           ) : null}
           <ul className="mt-10 grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
             {pricing.table.items.map((item) => (
               <li key={item.header} className="bg-card px-5 py-7">
-                <p className="text-sm font-bold text-eyebrow">{item.header}</p>
-                <p className="mt-3 text-sm leading-relaxed text-foreground">{item.body}</p>
+                <p className="whitespace-pre-line text-sm font-bold text-eyebrow">{item.header}</p>
+                <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-foreground">{item.body}</p>
               </li>
             ))}
           </ul>
@@ -94,11 +94,11 @@ export default function PricingPage() {
       <section className="border-t border-border bg-band">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-[0.8fr_1.2fr] md:py-20">
           <div>
-            <p className="text-sm font-bold text-eyebrow">{pricing.faq.eyebrow}</p>
-            <h2 className="mt-2 text-3xl font-normal text-foreground md:text-5xl">
+            <p className="whitespace-pre-line text-sm font-bold text-eyebrow">{pricing.faq.eyebrow}</p>
+            <h2 className="mt-2 whitespace-pre-line text-3xl font-normal text-foreground md:text-5xl">
               {pricing.faq.title}
             </h2>
-            <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
+            <p className="mt-4 max-w-md whitespace-pre-line text-base leading-relaxed text-muted-foreground">
               {pricing.faq.body}
             </p>
             <Link
@@ -114,10 +114,10 @@ export default function PricingPage() {
           <Accordion className="divide-y divide-border">
             {pricing.faq.items.map((faq) => (
               <AccordionItem key={faq.q} value={faq.q}>
-                <AccordionTrigger className="py-4 text-base font-bold text-foreground hover:no-underline">
+                <AccordionTrigger className="py-4 whitespace-pre-line text-base font-bold text-foreground hover:no-underline">
                   {faq.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-sm leading-relaxed text-muted-foreground">
+                <AccordionContent className="whitespace-pre-line text-sm leading-relaxed text-muted-foreground">
                   {faq.a}
                 </AccordionContent>
               </AccordionItem>

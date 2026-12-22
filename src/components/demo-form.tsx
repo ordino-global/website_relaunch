@@ -177,14 +177,14 @@ export function DemoForm() {
         >
           {demoForm.submit}
         </Button>
-        <p className="text-sm text-muted-foreground">
+        <p className="whitespace-pre-line text-sm text-muted-foreground">
           {demoForm.opensEmail(contactEmail)}
         </p>
       </div>
       {note ? (
         <div className="rounded-2xl border border-border bg-chip p-4" role="status">
-          <p className="font-bold text-foreground">{demoForm.noteReady}</p>
-          <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+          <p className="whitespace-pre-line font-bold text-foreground">{demoForm.noteReady}</p>
+          <p className="mt-1 whitespace-pre-line text-sm leading-relaxed text-muted-foreground">
             {demoForm.noteHint(contactEmail)}
           </p>
           <pre className="mt-3 whitespace-pre-wrap text-sm text-foreground">{note}</pre>

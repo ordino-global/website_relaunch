@@ -6,8 +6,8 @@ export const developer = {
   },
   hero: {
     eyebrow: "Developers",
-    title: "The queue, inside the stack you already run.",
-    body: "Ordino is API-first middleware for virtual queuing. Ticketing, the app and park operations stay where they are. The guest journey stays in one place, across the systems your team already knows.",
+    title: "Virtual queueing that works with your existing stack\nComplex made simple",
+    body: "Ordino is your API-first platform for virtual queuing. AWS-hosted and globally scalable. Designed to integrate with your eCommerce, Mobile app, CRM and park operations systems out-of-the-box.",
   },
   build: {
     title: "Build with Ordino platform",
@@ -58,5 +58,5 @@ export const developer = {
       },
     ],
   },
-  cta: "Talk to us about your stack",
+  cta: "Explore our documentation",
 } as const;

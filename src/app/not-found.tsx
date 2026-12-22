@@ -6,9 +6,9 @@ import { chrome } from "@/content/chrome";
 export default function NotFound() {
   return (
     <section className="mx-auto max-w-3xl px-5 py-24">
-      <p className="text-sm font-bold text-eyebrow">{chrome.notFound.code}</p>
-      <h1 className="mt-3 text-4xl font-medium text-foreground">{chrome.notFound.title}</h1>
-      <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
+      <p className="whitespace-pre-line text-sm font-bold text-eyebrow">{chrome.notFound.code}</p>
+      <h1 className="mt-3 whitespace-pre-line text-4xl font-medium text-foreground">{chrome.notFound.title}</h1>
+      <p className="mt-4 max-w-md whitespace-pre-line text-base leading-relaxed text-muted-foreground">
         {chrome.notFound.body}
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
