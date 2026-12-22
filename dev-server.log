@@ -1,0 +1,23 @@
+
+> ordino@0.1.0 dev
+> next dev -H 0.0.0.0 -p 3847 -p 3000
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://0.0.0.0:3000
+✓ Ready in 1365ms
+✓ Running next.config.ts took 155ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+ GET / 200 in 908ms (next.js: 399ms, application-code: 509ms)
+ GET / 200 in 111ms (next.js: 5ms, application-code: 105ms)
+ GET / 200 in 68ms (next.js: 2.0ms, application-code: 66ms)
+ GET / 200 in 429ms (next.js: 26ms, application-code: 403ms)
+ GET / 200 in 139ms (next.js: 4ms, application-code: 135ms)
+ GET / 200 in 214ms (next.js: 18ms, application-code: 197ms)
+ GET /privacy 200 in 104ms (next.js: 38ms, application-code: 66ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+ GET / 200 in 58ms (next.js: 4ms, application-code: 54ms)
+
+C:\Users\sebas\python_projects\website_relaunch>
