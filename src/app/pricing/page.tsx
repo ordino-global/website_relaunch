@@ -36,57 +36,11 @@ export default function PricingPage() {
 
       <section className="border-y border-border bg-band">
         <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
-          <p className="text-sm font-bold text-eyebrow">{pricing.table.eyebrow}</p>
-          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
-            {pricing.table.title}
-          </h2>
-          <div className="mt-10 overflow-x-auto rounded-2xl border border-border bg-card">
-            <table className="w-full min-w-[640px] border-separate border-spacing-0 text-left text-sm">
-              <thead>
-                <tr className="text-eyebrow">
-                  {pricing.table.headers.map((header) => (
-                    <th
-                      key={header}
-                      className={cn(
-                        "border-b border-border bg-card py-3 font-bold",
-                        header === "Capability" ? "pr-4" : "px-4",
-                      )}
-                    >
-                      {header}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {pricing.table.rows.map((row) => (
-                  <tr key={row[0]}>
-                    {row.map((cell, index) => (
-                      <td
-                        key={`${row[0]}-${index}`}
-                        className={cn(
-                          "border-b border-border py-3 align-top",
-                          index === 0 ? "pr-4 font-semibold text-foreground" : "px-4 text-muted-foreground",
-                          cell === pricing.table.highlight && "font-bold text-eyebrow",
-                        )}
-                      >
-                        {cell}
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-y border-border">
-        <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
           <p className="text-sm font-bold text-eyebrow">{pricing.shapes.eyebrow}</p>
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             {pricing.shapes.title}
           </h2>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
+          <p className="mt-4 max-w-2xl whitespace-pre-line text-base leading-relaxed text-muted-foreground">
             {pricing.shapes.body}
           </p>
           <div className="mt-10 grid items-stretch gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,22rem)] lg:gap-12">
@@ -112,6 +66,28 @@ export default function PricingPage() {
               />
             </figure>
           </div>
+        </div>
+      </section>
+
+      <section className="border-y border-border">
+        <div className="mx-auto max-w-6xl px-5 py-16 md:py-20">
+          <p className="text-sm font-bold text-eyebrow">{pricing.table.eyebrow}</p>
+          <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
+            {pricing.table.title}
+          </h2>
+          {pricing.table.body ? (
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
+              {pricing.table.body}
+            </p>
+          ) : null}
+          <ul className="mt-10 grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+            {pricing.table.items.map((item) => (
+              <li key={item.header} className="bg-card px-5 py-7">
+                <p className="text-sm font-bold text-eyebrow">{item.header}</p>
+                <p className="mt-3 text-sm leading-relaxed text-foreground">{item.body}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

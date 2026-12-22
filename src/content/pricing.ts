@@ -13,47 +13,53 @@ export const pricing = {
   shapes: {
     eyebrow: "How we price a venue",
     title: "One product, many shapes",
-    body: "We consier a range of metrics, not locked-down packages. The platform is the same. The emphasis follows the operation and we always want you to get the most out of Ordino.",
+    body: "We consier a range of metrics, not locked-down packages. The platform is the same. The emphasis follows the operation and we always want you to get the most out of Ordino.\n\nWe will build a detailed simulation of your venue so we can agree the best mix of packages and configurations so as many guests as possible can benefit and there are no unwelcome surprises.",
     image: "/photos/venue-theme-parks.jpg",
     imageAlt:
       "An older couple laugh together on a theme park ride at dusk, with carnival lights behind them.",
     items: [
       {
         n: "01",
-        name: "Estate",
-        aside: "Theme parks",
-        body: "A full guest day across a larger estate. Parallel, premium and ADApt run together, with a real-time feed into the systems that already run the park.",
+        name: "Theme parks",
+        aside: "High volume and longer seasons",
+        body: "A full guest day across a larger estate. A full range of integrations with eCommerce, Mobile, CRM, Operations systems.  Parallel, premium and ADApt run together for a full range of experience options. Expect pricing to scale with venue attendance so you aren't penalised for maximising your usage.",
       },
       {
         n: "02",
-        name: "Seasonal",
-        aside: "Water parks",
-        body: "A short season and a tight margin. Onboarding stays low-touch, with wearable-first and kiosk access beside parallel and premium modes.",
+        name: "Water parks",
+        aside: "Shorter seasons and wearable options",
+        body: "A short season and a tight margin demand focussed solutions at a realistic price point. A full range of integrations included as required.  Onboarding stays low-touch, with wearable-first and kiosk access to deliver parallel and premium packages.",
       },
       {
         n: "03",
-        name: "Event",
-        aside: "Sports and cultural venues",
-        body: "From a single line to a complex venue. Self-service access, free at the point of use where that is the offer, and premium where it earns its place.",
+        name: "Cultural venues",
+        aside: "Continuous or seasonal high value events and exhibits",
+        body: "From a single line for a seasonal event or exhibit to a complex year-round venue. Integrations specific to your operation. Specific queueing behavior to suit your operation.  Our pricing scales down as well as up to meet your circumstances.",
       },
     ],
   },
   table: {
-    eyebrow: "What's included",
-    title: "What the agreement covers",
-    headers: ["Capability", "What you get"],
-    rows: [
-      ["Parallel queue", "Included"],
-      ["Premium access", "Included", "Included", "Included"],
-      ["ADApt", "Included", "Included", "Included"],
-      ["Real-time data feed", "Included", "Included", "Included"],
-      ["API into your stack", "Included", "Included", "Included"],
-      ["Wearable and kiosk", "Built for this", "Available", "Available"],
-      ["Low-touch onboarding", "Built for this", "Scoped with you", "Scoped with you"],
-      ["Free at point of use", "Available", "Available", "Built for this"],
-      ["Single line to complex venues", "Available", "Available", "Built for this"],
+    eyebrow: "The Ordino difference",
+    title: "How we think about pricing",
+    body: "We understand the competition, whether that be established providers, or your own home grown offering.  We understand the sensitivites around sharing your revenue and we are agile enough to move with the market.",
+    items: [
+      {
+        header: "Widening access",
+      body: "Our vision is to be able to provide virtual queueing to literally every venue and attraction; our tech is designed specifically to do this and it works best when we manage all capacity for every guest persona in your venue.",
+      },
+      {
+        header: "Scalability",
+        body: "Ordino is built on the most modern and scalable AWS stack which enables us to scale pricing to suit any venue size.",
+      },
+      {
+        header: "Partnership",
+        body: "We are laser-focussed on queueing and Ordino is built to be plug-and-play with your existing systems so we don't duplicate what you have. Working with your existing team and vendors is all included.",
+      },
+      {
+        header: "Custom projects",
+        body: "During our partnership you will benefit from roadmap releases like any other SAAS product and we would love to work with you on ideas for delivery.  If you would like to talk about wider guest experience ideas, gamification, reccomendations, novel UX project, let's talk.",
+      },
     ],
-    highlight: "Built for this",
   },
   faq: {
     eyebrow: "Q & A",

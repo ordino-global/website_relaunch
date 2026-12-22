@@ -67,6 +67,11 @@ export default function HomePage() {
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             {home.day.title}
           </h2>
+          <div className="mt-4 max-w-2xl space-y-3 text-base leading-relaxed text-muted-foreground">
+            {home.day.body.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
           <ol className="mt-10 grid gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-5">
             {home.day.points.map((point) => (
               <li key={point.n} className="bg-card px-5 py-7">
@@ -86,6 +91,11 @@ export default function HomePage() {
           <h2 className="mt-2 max-w-2xl text-3xl font-normal text-foreground md:text-5xl">
             {home.modes.title}
           </h2>
+          <div className="mt-4 max-w-2xl space-y-3 text-base leading-relaxed text-muted-foreground">
+            {home.modes.body.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
           <div className="mt-10 grid items-stretch gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,22rem)] lg:gap-12">
             <ol className="divide-y divide-border border-y border-border">
               {home.modes.items.map((mode) => (

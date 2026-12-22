@@ -14,6 +14,9 @@ export const home = {
   day: {
     eyebrow: "Why Ordino Park Platform",
     title: "Complex made simple",
+    body: [
+      "Ordino balances the competing demands of maximising premium revenue with the need to preserve and build NPS and repeat business. We account for every guest persona to manage your venue capacity holistically with our unique proprietary capabilities.",
+    ],
     points: [
       {
         n: "01",
@@ -40,6 +43,9 @@ export const home = {
   modes: {
     eyebrow: "Guest experience",
     title: ["One day, three experiences"],
+    body: [
+      "Ordino is designed to provide an intuitive and compelling digital experience that enhances the guest day, whether they want to explore while they wait out of line, maximise their thrill levels or benefit from an equitable family day out.",
+    ],
     image: "/photos/guest-experience.jpg",
     imageAlt:
       "A hand holds a phone up to photograph a Ferris wheel at sunset.",
@@ -60,7 +66,7 @@ export const home = {
         n: "03",
         name: "ADApt",
         aside: "Equity by design",
-        body: "Disabled guests and their carers get a day that was designed for them through our parnerships with industry leading accesibility credentialling and advisory goups.  More equity and more fun, leaving your team to help those that need it most.",
+        body: "Disabled guests and their carers get a day that was designed for them through our parnerships with industry leading accesibility credentialling and advisory groups.  More equity and more fun, leaving your team to help those that need it most.",
       },
     ],
   },
@@ -68,7 +74,7 @@ export const home = {
     eyebrow: "Who we work with",
     title: "Theme parks, water parks and cultural attractions",
     body: [
-      "Your guests get the experience they expect, and get the time back to explore, spend and make memories.",
+      "Your guests get the experience they expect, and get the time back to explore, spend and make memories. Ordino scales effortlessly from a single tightly managed Gallery exhibition to a multi-million guest Theme Park.",
     ],
     items:[
       {
@@ -114,7 +120,7 @@ export const home = {
       {
         icon: "handshake",
         title: "Partnership",
-        body: "Our partnership approach allows Ordino to be hyper-focused on our speciality - Virtual Queuing.\n\nOur API-first model ensures interoperability with your operational ecosystem eradicating duplication in your tech stack and guest journey, reducing friction and overhead.\n\nOur real time data feed enables you to make better decisions when it matters most.",
+        body: "Our partnership approach allows Ordino to be laser-focused on our speciality - Virtual Queuing.\n\nOur API-first model ensures interoperability with your operational ecosystem eradicating duplication in your tech stack and guest journey, reducing friction and overhead.\n\nOur real time data feed enables you to make better decisions when it matters most.",
       },
     ],
   },
