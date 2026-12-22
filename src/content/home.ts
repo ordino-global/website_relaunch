@@ -3,10 +3,10 @@ export const home = {
     imageAlt:
       "Guests on a theme park balcony watch a roller coaster, two of them holding up their phones.",
     eyebrow: "Ordino Park Platform",
-    title: "We built virtual queuing\nNow we have reimagined it",
+    title: "We built Virtual Queueing.\nNow we have reimagined it.",
     body: [
       "Nobody came to spend the day in line...",
-      "Game-changing virtual queuing from the people who built the industry standard, priced so you are never charged more for using it more.",
+      "Game-changing Virtual Queueing from the people who built the industry standard, priced so you are never charged more for using it more.",
     ],
     commercialCta: "The commercial model",
   },
@@ -73,7 +73,7 @@ export const home = {
     eyebrow: "Who we work with",
     title: "Theme parks, water parks and cultural attractions",
     body: [
-      "Your guests get the experience they expect, and get the time back to explore, spend and make memories. Ordino scales effortlessly from a single tightly managed Gallery exhibition to a multi-million guest Theme Park.",
+      "Your guests get the experience they expect, and get the time back to explore, spend and make memories. Ordino scales effortlessly from a single tightly managed gallery exhibition to a multi-million guest theme park.",
     ],
     items:[
       {
@@ -82,7 +82,7 @@ export const home = {
         image: "/photos/venue-theme-parks.jpg",
         imageAlt:
           "An older couple laugh together on a theme park ride at dusk, with carnival lights behind them.",
-        points: ["API-first", "Parallel queuing", "Premium", "ADApt", "Real-time feed"],
+        points: ["API-first", "Parallel queueing", "Premium", "ADApt", "Real-time feed"],
       },
       {
         name: "Water parks",
@@ -109,7 +109,7 @@ export const home = {
       {
         icon: "atom",
         title: "Knowledge",
-        body: "Ordino was founded by industry experts with four decades of experience in Virtual Queuing technology.\n\nOur solutions are created with a deep understanding of your business, your treasured guests and industry-wide pain points.\n\nWe understand the needs and wants of every demographic in your park so together we can make queuing products more widely accessible.",
+        body: "Ordino was founded by industry experts with four decades of experience in Virtual Queueing technology.\n\nOur solutions are created with a deep understanding of your business, your treasured guests and industry-wide pain points.\n\nWe understand the needs and wants of every demographic in your park so together we can make queueing products more widely accessible.",
       },
       {
         icon: "dollar",
@@ -119,22 +119,22 @@ export const home = {
       {
         icon: "handshake",
         title: "Partnership",
-        body: "Our partnership approach allows Ordino to be laser-focused on our speciality - Virtual Queuing.\n\nOur API-first model ensures interoperability with your operational ecosystem eradicating duplication in your tech stack and guest journey, reducing friction and overhead.\n\nOur real time data feed enables you to make better decisions when it matters most.",
+        body: "Our partnership approach allows Ordino to be laser-focused on our speciality - Virtual Queueing.\n\nOur API-first model ensures interoperability with your operational ecosystem eradicating duplication in your tech stack and guest journey, reducing friction and cost.\n\nOur real time data feed enables you to make better decisions when it matters most.",
       },
     ],
   },
   cards: {
     pricing: {
       eyebrow: "Pricing",
-      title: "No revenue share",
-      titleLine2: "No surprises",
-      body: "Ordino works best when you use everything in the toolkit so we don't charge feature by feature. Our modern SaaS agreement is built to scale with your venue. You know the costs up front and we don't charge you more for succeeding.",
+      title: "No revenue share.",
+      titleLine2: "No surprises.",
+      body: "Ordino works best when you use everything in the toolkit, so we don't charge feature by feature. Our modern SaaS agreement is built to scale with your venue. You know the costs up front and we don't charge you more for succeeding.",
       cta: "See how a proposal is built",
     },
   },
   demo: {
     eyebrow: "Get in touch",
     title: "Let's talk",
-    body: "Let's talk about your venue and what you want from the day - more accurate wait time modelling, premium revenue, smoother operations, equitable accessibility.\n\nWe reply from the same address.",
+    body: "Let's talk about your venue and your vision - more accurate wait time modelling, premium revenue, smoother operations, equitable accessibility.\n\nWe reply from the same address.",
   },
 } as const;

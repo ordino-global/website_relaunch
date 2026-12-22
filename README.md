@@ -1,6 +1,6 @@
 # Ordino
 
-Marketing site for Ordino, virtual queuing and capacity management for theme parks, water parks, sports venues and cultural attractions.
+Marketing site for Ordino, Virtual Queueing and capacity management for theme parks, water parks, sports venues and cultural attractions.
 
 The brand is unchanged: the orb logo, the Silka typeface, and the existing palette (navy `#1C244B`, amber `#FCB140`, coral `#F15D3E`, magenta `#DC237C`, plum `#7A297A` / `#92278F`). Home covers the guest day, the three modes and the venue types. `/pricing` explains the SaaS model without a public rate card. `/developer` explains the API-first fit. `/privacy` carries the company privacy policy.
 

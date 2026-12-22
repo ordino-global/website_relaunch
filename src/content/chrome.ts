@@ -13,7 +13,7 @@ export const chrome = {
   skipToContent: "Skip to content",
   privacyNav: "Privacy",
   footerBlurb:
-    "Virtual queuing for theme parks, water parks and cultural attractions. Complex made simple.",
+    "Virtual Queueing for theme parks, water parks and cultural attractions. Complex made simple.",
   companyNoPrefix: "Company No.",
   notFound: {
     code: "404",
@@ -25,7 +25,7 @@ export const chrome = {
   demoForm: {
     labels: {
       name: "Name",
-      email: "Work email",
+      email: "Email",
       venue: "Venue",
       role: "Role",
       topics: "What should we talk about?",
@@ -70,15 +70,15 @@ export const chrome = {
   },
   metadata: {
     title: {
-      default: "Ordino | Virtual queuing for theme parks and attractions",
+      default: "Ordino | Virtual Queueing for theme parks and attractions",
       template: "%s · Ordino",
     },
     description:
-      "Ordino delivers virtual queuing and capacity management for theme parks, water parks and cultural attractions. Complex made simple.",
+      "Ordino delivers Virtual Queueing and capacity management for theme parks, water parks and cultural attractions. Complex made simple.",
     openGraph: {
-      title: "Ordino | Virtual queuing for theme parks and attractions",
+      title: "Ordino | Virtual Queueing for theme parks and attractions",
       description:
-        "Virtual queuing and capacity management for attractions. Better flow, better engagement, better business.",
+        "Virtual Queueing and capacity management for attractions. Better flow, better engagement, better business.",
       siteName: "Ordino",
     },
   },

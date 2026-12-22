@@ -8,12 +8,12 @@ export const pricing = {
     eyebrow: "Pricing",
     title: "No revenue share",
     titleLine2: "No surprises",
-    body: "Ordino works best when you use everything in the toolkit so we don't charge feature by feature. Our modern SaaS agreement is built to scale with your venue. You know the costs up front and we don't charge you more for succeeding.",
+    body: "Ordino works best when you use everything in the toolkit, so we don't charge feature by feature. Our modern SaaS agreement is built to scale with your venue. You know the costs up front and we don't charge you more for succeeding.",
   },
   shapes: {
     eyebrow: "How we price a venue",
     title: "One product, many shapes",
-    body: "We consier a range of metrics, not locked-down packages. The platform is the same. The emphasis follows the operation and we always want you to get the most out of Ordino.\n\nWe will build a detailed simulation of your venue so we can agree the best mix of packages and configurations so as many guests as possible can benefit and there are no unwelcome surprises.",
+    body: "We will build a detailed simulation of your venue so we can agree the best mix of features and packages. We want you to get the most out of Ordino without any unwelcome surprises.",
     image: "/photos/venue-theme-parks.jpg",
     imageAlt:
       "An older couple laugh together on a theme park ride at dusk, with carnival lights behind them.",
@@ -22,19 +22,19 @@ export const pricing = {
         n: "01",
         name: "Theme parks",
         aside: "High volume and longer seasons",
-        body: "A full guest day across a larger estate. A full range of integrations with eCommerce, Mobile, CRM, Operations systems.  Parallel, premium and ADApt run together for a full range of experience options. Expect pricing to scale with venue attendance so you aren't penalised for maximising your usage.",
+        body: "Parallel, premium and ADApt run together for the full Ordino experience. Integrations with eCommerce, Mobile, CRM, and Operations systems for seamless guest and operator flows. Expect pricing to scale with venue attendance so you aren't penalised for maximising your usage.",
       },
       {
         n: "02",
         name: "Water parks",
         aside: "Shorter seasons and wearable options",
-        body: "A short season and a tight margin demand focussed solutions at a realistic price point. A full range of integrations included as required.  Onboarding stays low-touch, with wearable-first and kiosk access to deliver parallel and premium packages.",
+        body: "Short seasons and tight margins demand focused solutions at a realistic price point. A full range of integrations included as required.  Onboarding stays low-touch, with wearable-first and kiosk access to deliver parallel and premium packages.",
       },
       {
         n: "03",
         name: "Cultural venues",
-        aside: "Continuous or seasonal high value events and exhibits",
-        body: "From a single line for a seasonal event or exhibit to a complex year-round venue. Integrations specific to your operation. Specific queueing behavior to suit your operation.  Our pricing scales down as well as up to meet your circumstances.",
+        aside: "Continuous or seasonal high value attractions",
+        body: "From a single line for a seasonal event to a complex year-round venue; integrations specific to your operation. Our proprietry queueing algorithms cater for your needs.  Our pricing scales down as well as up to meet your circumstances.",
       },
     ],
   },
@@ -45,19 +45,19 @@ export const pricing = {
     items: [
       {
         header: "Widening access",
-      body: "Our vision is to be able to provide virtual queueing to literally every venue and attraction; our tech is designed specifically to do this and it works best when we manage all capacity for every guest persona in your venue.\n\nLets build a setup that reflects your values and your guests. ",
+      body: "Our vision is to provide Virtual Queueing to literally every venue.\n\n Our tech is designed specifically to do this and works best when we manage all capacity for every guest persona in your venue.\n\nLets build a setup that reflects your values and your guests. ",
       },
       {
         header: "Scalability",
-        body: "Ordino is built on the most modern and scalable AWS stack which enables us to scale pricing to suit any venue size.\n\nFrom a small scale pilot to an enterprise deal, commercials will scale and reflect the journey together.",
+        body: "Ordino is built on the most modern and scalable AWS stack, enabling us to scale pricing to suit any venue size.\n\nFrom a small scale pilot to an enterprise deal, commercials will scale and reflect the journey together.",
       },
       {
         header: "Partnership",
-        body: "We are laser-focussed on queueing and Ordino is built to be plug-and-play with your existing systems so we don't duplicate what you have.\n\nWorking with your existing team and vendors is all included.",
+        body: "We are laser-focused on queueing and Ordino is built to be plug-and-play with your existing systems so we don't duplicate what you already have.\n\nWorking with your existing team and vendors is all included.",
       },
       {
         header: "Custom projects",
-        body: "During our partnership you will benefit from roadmap releases like any other SAAS product and we would love to work with you on ideas for delivery.\n\nIf you would like to partner on wider guest experience ideas, gamification, reccomendations, novel UX project, let's talk.",
+        body: "During our partnership you will benefit from roadmap releases like any other SAAS product, and we would love to work with your ideas on delivery.\n\nIf you would like to partner on wider guest experience ideas, gamification, reccomendations, or novel UX project, let's talk.",
       },
     ],
   },
@@ -73,11 +73,11 @@ export const pricing = {
       },
       {
         q: "Why is there no rate card?",
-        a: "A public price would oversimplify your unique operation. We will share our base metrics when we enter discussions, agree a fee for your operation, and we agree what is included before you sign.",
+        a: "A public price would oversimplify your unique operation. We will share our base metrics when we enter discussions, agree a fee for your operation, and what is included before you sign.",
       },
       {
         q: "How do we test the numbers before signing?",
-        a: "Our simulator runs your park with real data and overlays your chosen package structure so you can see what virtual queuing does to your season before you sign anything. Nobody else in the industry has this capability.",
+        a: "Our simulator runs your park with real data and overlays your chosen package structure so you can see what Virtual Queueing does to your season before you sign anything. Nobody else in the industry has this capability.",
       },
       {
         q: "Are features sold as add-ons?",
