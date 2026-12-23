@@ -40,8 +40,19 @@ export default function HomePage() {
           <p className="whitespace-pre-line text-sm font-bold tracking-[0.16em] text-eyebrow uppercase">
             {home.hero.eyebrow}
           </p>
-          <h1 className="mt-3 max-w-5xl whitespace-pre-line text-4xl leading-[1.05] font-bold text-white sm:text-5xl md:text-6xl">
-            {home.hero.title}
+          <h1 className="mt-3 max-w-5xl text-4xl leading-[1.05] font-bold text-white sm:text-5xl md:text-6xl">
+            {home.hero.title.split("\n").map((line, index) => (
+              <span
+                key={`${index}-${line}`}
+                className={
+                  index === 0
+                    ? "block whitespace-pre-line"
+                    : "mt-[0.5em] block whitespace-pre-line"
+                }
+              >
+                {line}
+              </span>
+            ))}
           </h1>
           <div className="mt-5 max-w-2xl space-y-3 text-base leading-relaxed text-white/85 md:text-[1.05rem]">
             {home.hero.body.map((paragraph) => (

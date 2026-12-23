@@ -3,7 +3,7 @@ export const home = {
     imageAlt:
       "Guests on a theme park balcony watch a roller coaster, two of them holding up their phones.",
     eyebrow: "Ordino Park Platform",
-    title: "We built Virtual Queueing.\nNow we have reimagined it.",
+    title: "We built Virtual Queueing\nNow we have reimagined it",
     body: [
       "Nobody came to spend the day in line...",
       "Game-changing Virtual Queueing from the people who built the industry standard, priced so you are never charged more for using it more.",
