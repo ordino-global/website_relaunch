@@ -114,7 +114,7 @@ export const home = {
       {
         icon: "dollar",
         title: "Value",
-        body: "We create value in your business through incremental revenue, increased guest satisfaction and loyalty.\n\nWe understand the operational benefits that you gain from our advanced tools and integrations.\n\nOur modern SAAS commercial models empower you to maximise the benefit from every feature and function without hidden extras.",
+        body: "We create value in your business through incremental revenue, increased guest satisfaction and loyalty.\n\nWe understand the operational benefits that you gain from our advanced tools and integrations.\n\nOur modern SaaS commercial models empower you to maximise the benefit from every feature and function without hidden extras.",
       },
       {
         icon: "handshake",
